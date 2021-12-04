@@ -1,0 +1,118 @@
+# Tools
+
+Good tools will help tremendously in building this without frustration. Here are some options:
+
+| Tool  | Type  | US Shops  | Cost  |
+| ---   | ----  | --- | ---: |
+| Soldering iron    | Temperature controlled | Hakko FX-888D [Adafruit](https://www.adafruit.com/product/1204)   | $130  |
+| Thin solder     | 0.5mm recommended | Lead free SAC305 50g [Adafruit](https://www.adafruit.com/product/1930)   | $18  |
+| Safety Goggles  |    |          | $10 |
+| Tweezers | cross-lock       | [Sparkfun](https://www.sparkfun.com/products/12572) | $4 |
+| Magnifier on stand  |  |  [Adafruit](https://www.adafruit.com/product/291)   | $6  |
+| Flux  | no-clean |  [Adafruit](https://www.adafruit.com/product/3468)   | $8  |
+| Good lighting |
+
+A portable iron that people like is the [Pinecil](https://www.pine64.org/pinecil/) or the [TS100](https://www.ifixit.com/Store/Tools/TS100-Soldering-Iron/IF145-477). It is less expensive, though you would need to add a power supply, stand, and brass wire ball, and possibly a set of tips instead of the default one.
+
+These additional ones are nice to have:
+
+| Tool  | Type  | US Shops  | Cost  |
+| ---   | ----  | --- | ---: |
+| Keycap puller  |  |  [Amazon](https://www.amazon.com/Stainless-Mechanical-Keyboard-Removing-keyboard/dp/B075CZCTXM/ref=asc_df_B075CZCTXM/)   | $5  |
+| Solder sucker |    | Engineer [Adafruit](https://www.adafruit.com/product/1597) $18, Basic (harder to use) [Adafruit](https://www.adafruit.com/product/148) $5 | $18 |
+| Flush diagonal cutters |     | [Adafruit](https://www.adafruit.com/product/152) | $7  |
+| Silicon solder work pad |    | [SparkFun](https://www.sparkfun.com/products/14672), [Adafruit](https://www.adafruit.com/product/3536) | $10 |
+
+
+# Parts
+
+The parts to create the keyboard are described below.
+In many cases just the footprint and specification matters, e.g. SOT-23 and BAV70, not the exact part or source.
+I've listed the specification and footprint but also specific parts and sources that I used or that seem like good choices. The sources are focused on the USA as I am there.
+
+## Board Hardware
+
+At its core, the board needs MCUs, diodes, TRRS jacks and optionally reset switches.
+
+| Part  | Type  | Count | US Shops  | Cost  |
+| ---   | ----  | ----:   | --- | ---: |
+| MCU    | ProMicro, Elite-C, Nice!nano | 2 |  [Keebio](https://keeb.io/collections/diy-parts/products/elite-c-low-profile-version-usb-c-pro-micro-replacement-atmega32u4), [MKUltra](https://mkultra.click/elite-c-v4/), [LittleKeyboards](https://www.littlekeyboards.com/collections/mcus/products/elite-c-v3)   | $36  |
+| Diodes |  BAV70 SOT-23 | 24  | [Digi-Key](https://www.digikey.com/en/products/detail/panjit-international-inc/BAV70-AU-R1-000A1/14660844), [Mouser](https://www.mouser.com/ProductDetail/Toshiba/BAV70LM?qs=BZBei1rCqCActe0RKyHdcw%3D%3D)  | $5 |
+| TRRS Jack | MJ-4PP-9 or PJ-320A | 2 | [Keebio](https://keeb.io/products/trrs-jack-3-5mm), [Amazon](https://www.amazon.com/uxcell-Connector-Female-Socket-PJ-320A/dp/B07KY8NMD5) | $1 |
+| Reset Switch  | 5.2 x 5.2 mm | 2 | Alps SKQG at [Mouser](https://www.mouser.com/ProductDetail/Alps-Alpine/SKQGAFE010?qs=N5Jky1br14NfR%252BVUVAoP9A%3D%3D), COMAX at [Digi-Key](https://www.digikey.com/en/products/detail/apem-inc/MJTP1117/1795496) | $1 |
+
+Either the Alps SKQG or a COMAX work as the reset switch.
+
+A search page of options beyond those above may help, part avalability is uncertain with the pandemic.
+Each diode is: BAV70, packaged as SOT-23-3, supplied as cut tape.
+Here are [DigiKey](https://www.digikey.com/en/products/filter/diodes-rectifiers-arrays/286?s=N4IgjCBcpgTAnBaIDGUBmBDANgZwKYA0IA9lANogAsADAKwDM88IxtdVYNr19tLAXWIAHAC5QQAZVEAnAJYA7AOYgAvsTDwAHC2RpIWPEVIUQ3ISDETp85WuIBaOlFD7DBYmUiVYIAavUQX28QACEAQQA1AHZzVSA)
+and [Mouser](https://www.mouser.com/c/semiconductors/discrete-semiconductors/diodes-rectifiers/diodes-general-purpose-power-switching/?package%20%2F%20case=SOT-23%7C~SOT-23-3&series=BAV70~~BAV70L&active=y&rp=semiconductors%2Fdiscrete-semiconductors%2Fdiodes-rectifiers%2Fdiodes-general-purpose-power-switching%7C~Series)
+searches for that.
+
+<details>
+Of the two reset switches, the Alps seems well regarded for keyboards,
+ though the COMAX should function just as well.
+Both fit the footprint on the PCB.
+The Alps SKQG and COMAX both have legs 1.0 wide, centers 3.7 apart, and extending to 6.4mm.
+Their spec sheets each suggest a footprint with pads 1.1 x 1.8 with centers 3.7 and 6.2 apart, which is what Hillside has.
+
+The switch details are:
+
+- Alps SKQG [SKQGAFE010](http://www.alps.com/prod/info/E/HTML/Tact/SurfaceMount/SKQG/SKQGAFE010.html) available from
+[Mouser](https://www.mouser.com/ProductDetail/Alps-Alpine/SKQGAFE010?qs=N5Jky1br14NfR%252BVUVAoP9A%3D%3D)
+with 100 grams force.  
+- COMAX RS-187R05A2-DS MT RT
+available from
+[Digi-Key](https://www.digikey.com/htmldatasheets/production/877745/0/0/1/rs-187r05-ds-mt-rt-drawing.html)
+
+JLCPCB's available basic tactile switch, TS-1187A-B-A-B [#C318884](https://lcsc.com/product-detail/Tactile-Switches_XKB-Connectivity-TS-1187A-B-A-B_C318884.html), has a leg profile that extends just 0.1mm (+- 0.25mm) further than the Alps and COMAX ones, though the pads of their suggested footprint are much larger and the body is 0.1mm smaller.
+
+You can also go without the reset switch as you can set a key on a layer to do that.
+Or with tweezers you can briefly connect the two vias on the reset footprint, or their connected pads.
+</details>
+
+## MCU Sockets
+
+It is highly recommended that you socket the MCU as insurance against a damaged MCU bricking half of the keyboard. Or of a year from now wanting the latest cool MCU instead of the one soldered to your keyboard with the 24 closely spaced pins it came with. So I'm only going to go over the socketed approach. (The non-socketed approach does not need any extra parts anyway beyond the square pins that came with your MCU, pin that don't work with either of the below options.)
+
+There are two main options:
+- If you *ever* think you might want to use a wireless nice!nano, you want to use higher profile sockets to provide battery space under the facedown MCU. Of the higher profile sockets, Mil-Max has a higher profile socket that has just enough clearance for the MCU and battery. You can get similar machine pin sockets from several sources.
+
+| Part  | Type  | Count | US Shops | Cost  |
+| ---   | ----  | ----:   | --- | ---: |
+| Machine pin female sockets | 0.1" pitch, single row of 12 | 4 | [MKUltra](https://mkultra.click/mill-max-micro-controller-sockets-and-pins/) | $10 |
+| MCU pins | Mil-Max pin: 3320-0-00-15-00-00-03-0 | 48 | [MKUtra](https://mkultra.click/mill-max-micro-controller-sockets-and-pins/), [DigiKey](https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/3320-0-00-15-00-00-03-0/4147392), LittleKeyboards   |  $5 |
+
+- If you will *never* use a nice!nano wireless MCU, the common choice is ultra low Mil-Max headers and brass pins. The 48 pins come loose and you need to push them into the sockets to align them in a row before soldering the pins to the MCU, but the MCU sits a few millimeters lower as a result.
+
+| Part  | Type  | Count | US Shops | Cost  |
+| ---   | ----  | ----:   | --- | ---: |
+| Machine pin female sockets | Mil-Max Ultra Low header: 315-43-112-41-003000 | 4 | [MKUtra](https://mkultra.click/mill-max-micro-controller-sockets-and-pins/) $2.50 ea, [Digi-Key](https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/315-43-112-41-003000/4455232) $3.20 ea., Mouser $2.60 ea., [LittleKeyboards](https://www.littlekeyboards.com/products/mill-max-ultra-low-profile-sockets) $2.25 ea. | $10 |
+| MCU pins | Mil-Max pin: 3320-0-00-15-00-00-03-0 | 48 | [MKUtra](https://mkultra.click/mill-max-micro-controller-sockets-and-pins/), [DigiKey](https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/3320-0-00-15-00-00-03-0/4147392), LittleKeyboards   |  $5 |
+
+
+
+## Switches, Keycaps, Cables
+
+You'll need switches, keycaps, a USB cable to your computer, and a common TRS cable or a less common TRRS cable to connect the keyboard halves.
+
+| Part  | Type  | Count | US Shops  | Cost  |
+| ---   | ----  | ----:   | --- | ---: |
+| Switches | Choc v1 | 48 |  [MKUltra](https://mkultra.click/choc-switches), [LittleKeyBoards](https://www.littlekeyboards.com/collections/keyboard-switches), [MechanicalKeyboards](https://mechanicalkeyboards.com/shop/index.php?l=product_detail&p=6340)  | $33 |
+| Keycaps | Choc v1 | 48 |  MBK at: <br>-MKUltra ([black/white](https://mkultra.click/mbk-choc-keycaps), [colors](https://mkultra.click/mbk-colors/) <br> -LittleKeyboards([black/white big kit](https://www.littlekeyboards.com/collections/new-products/products/mbk-choc-low-profile-keycaps), Legend, Glow)  | $19 |
+| TRS or TRRS cable | 3.5mm  | 1 | TripLite (angled or straight plastic, one foot), Keebio(straight brass, metal sleeved, three foot), ZapCables(custom, metal jack), Mouser SparkFun (plastic 90, one foot)| $7 |
+| USB-C cable |    | 1 | Your choice, but the [Boardsource](https://boardsource.xyz/store/5f2ef9f22bf5e8714a60f62f) silicon one is very flexible.  |  $12 |   
+
+- You do *not* need a super high speed USB-C cable,
+  there is not much traffic from a keyboard to a computer.
+
+# Optional
+
+## Feet and LEDs
+
+The simplest 'stand' is flat on a desk, for which some small silicon feet will keep the pin bottoms and your desk separate. LEDs add some visual feedback of any modes the keyboard is in.
+
+| Part  | Type  | Count | US Shops | Cost  |
+| ---   | ----  | ----:   | --- | ---: |
+| LEDs   | SK6812-MINI-E | 10 | [Digi-Key](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512), Keebio, CustomKBD, Adafruit | $3 |
+| Silicon Feet | 2mm such as 3M SJ5302   | about 12| Amazon | $8 |
