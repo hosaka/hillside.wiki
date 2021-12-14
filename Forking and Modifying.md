@@ -1,5 +1,3 @@
-# Forking and Modifying
-
 You do not have to worry about anything here to build the board as it is.
 But if you want to fork it to make various modifications,
  these are some notes on if Hillside is an easy design to do that with.
