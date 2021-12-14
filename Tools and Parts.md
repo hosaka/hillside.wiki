@@ -5,23 +5,25 @@ Good tools will help tremendously in building this without frustration. Here are
 | Tool  | Type  | US Shops  | Cost  |
 | ---   | ----  | --- | ---: |
 | Soldering iron    | Temperature controlled | Hakko FX-888D [Adafruit](https://www.adafruit.com/product/1204)   | $130  |
+| Flux  | no-clean |  [Adafruit](https://www.adafruit.com/product/3468)   | $8  |
 | Thin solder     | 0.5mm recommended | Lead free SAC305 50g [Adafruit](https://www.adafruit.com/product/1930)   | $18  |
 | Safety Goggles  |    |          | $10 |
 | Tweezers | cross-lock       | [Sparkfun](https://www.sparkfun.com/products/12572) | $4 |
-| Magnifier on stand  |  |  [Adafruit](https://www.adafruit.com/product/291)   | $6  |
-| Flux  | no-clean |  [Adafruit](https://www.adafruit.com/product/3468)   | $8  |
+| Magnifier on stand  | 4x is helpful |  [Adafruit](https://www.adafruit.com/product/291)   | $6  |   
+| Solder wick |     | [Adafruit](https://www.adafruit.com/product/149) | $3 |
 | Good lighting |
 
-A portable iron that people like is the [Pinecil](https://www.pine64.org/pinecil/) or the [TS100](https://www.ifixit.com/Store/Tools/TS100-Soldering-Iron/IF145-477). It is less expensive, though you would need to add a power supply, stand, and brass wire ball, and possibly a set of tips instead of the default one.
+A portable iron that people like is the [Pinecil](https://www.pine64.org/pinecil/) or the [TS100](https://www.ifixit.com/Store/Tools/TS100-Soldering-Iron/IF145-477). They are less expensive, though you would need to add a power supply (or a powerful laptop charger), stand, and brass wire ball, and possibly a set of tips instead of the default one.
 
-These additional ones are nice to have:
+Additional tools that are nice to have:
 
 | Tool  | Type  | US Shops  | Cost  |
 | ---   | ----  | --- | ---: |
+| Silicon solder work pad |    | [SparkFun](https://www.sparkfun.com/products/14672), [Adafruit](https://www.adafruit.com/product/3536) | $10 |
 | Keycap puller  |  |  [Amazon](https://www.amazon.com/Stainless-Mechanical-Keyboard-Removing-keyboard/dp/B075CZCTXM/ref=asc_df_B075CZCTXM/)   | $5  |
 | Solder sucker |    | Engineer [Adafruit](https://www.adafruit.com/product/1597) $18, Basic (harder to use) [Adafruit](https://www.adafruit.com/product/148) $5 | $18 |
 | Flush diagonal cutters |     | [Adafruit](https://www.adafruit.com/product/152) | $7  |
-| Silicon solder work pad |    | [SparkFun](https://www.sparkfun.com/products/14672), [Adafruit](https://www.adafruit.com/product/3536) | $10 |
+| Multimeter | simple for any debugging | [Adafruit](https://www.adafruit.com/product/850) | $25 |
 
 
 # Parts
@@ -82,6 +84,8 @@ There are two main options:
 | ---   | ----  | ----:   | --- | ---: |
 | Machine pin female sockets | 0.1" pitch, single row of 12 | 4 | [MKUltra](https://mkultra.click/mill-max-micro-controller-sockets-and-pins/) | $10 |
 | MCU pins | Mil-Max pin: 3320-0-00-15-00-00-03-0 | 48 | [MKUtra](https://mkultra.click/mill-max-micro-controller-sockets-and-pins/), [DigiKey](https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/3320-0-00-15-00-00-03-0/4147392), LittleKeyboards   |  $5 |
+
+The [nRFMicro wiki](https://github.com/joric/nrfmicro/wiki/Sockets) has more information on machine pin sockets.
 
 - If you will *never* use a nice!nano wireless MCU, the common choice is ultra low Mil-Max headers and brass pins. The 48 pins come loose and you need to push them into the sockets to align them in a row before soldering the pins to the MCU, but the MCU sits a few millimeters lower as a result.
 
