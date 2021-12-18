@@ -34,13 +34,15 @@ If you are unsure about the quality of your soldering work,
 it would be prudent to test each diode with your multimeter.
 Flip the board over so the diodes are face down.
 
-Your multimeter's diode test feature should report a forward bias voltage drop of from 0.5v to 0.8v from pad 1 to pad 3, 
-  and a reverse bias reading of 0L, for open, from pad 3 back to pad 1.
-And similarly for pads 2 and 3.
-See [How to Test Diodes with a Digital Multimeter](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-diodes) 
- for more general information about diode testing 
- and how to test using resistance if your multimeter does not have a diode test.
+Your multimeter's diode test function should report a forward bias voltage drop from pad 1 to pad 3 of 0.5v to 0.8v, 
+  and a reverse bias reading from pad 3 back to pad 1 of 0L, for open.
+And similarly between pads 2 and 3.
 
 ![BAV70 has pads A1 and A2 together on one side and pad K on the other](image/bav70.png "BAV70 schematic")
+
+For more general information about diode testing, 
+ how to test using resistance if your multimeter lacks a diode test, 
+ or if you have uncommon germanium diodes,
+see [How to Test Diodes with a Digital Multimeter](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-diodes). 
 
 Next: [Socket MCU](Socket%20MCU)
