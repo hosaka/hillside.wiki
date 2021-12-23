@@ -8,6 +8,14 @@ This wiki describes what you need to order and build your board.
 Hillside is provided as gerber and KiCad files for ordering the PCB, build documentation, and QMK and ZMK firmware files.
 See the [README](https://github.com/mmccoyd/hillside) for Hillside's features, firmware access, and rationale.
 
+## KiCad 6
+
+The dev branch has updates that migrate the project to KiCad 6
+ and some cleanups enabled by that.
+I'm not ready to cut a version number with the changes 
+  but will eventually and will add a new gerber release.
+Any move to KiCad 6 is a one-way transition because of its new file format.
+
 ## PCB Manufacturing
 The gerber and drill files to send to a manufacturer are
   [here](https://github.com/mmccoyd/hillside/tree/master/kicad/gerber_hillside/).
