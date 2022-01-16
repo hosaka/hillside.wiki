@@ -5,7 +5,7 @@ This wiki describes what you need to order and build your board.
 
 ![Keyboard with Nice!nano and switches](image/nice_pair_stacked.png "Keyboard with Nice!nano and switches")
 
-Hillside is provided as KiCad files, zip files of the latest gerber release for ordering the PCB, 
+Hillside is provided as KiCad files, zips of the files for ordering the PCB, 
   build documentation, and QMK and ZMK firmware files.
 See the [README](https://github.com/mmccoyd/hillside) for Hillside's features, firmware access, and rationale.
 
