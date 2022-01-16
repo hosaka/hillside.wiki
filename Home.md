@@ -5,20 +5,20 @@ This wiki describes what you need to order and build your board.
 
 ![Keyboard with Nice!nano and switches](image/nice_pair_stacked.png "Keyboard with Nice!nano and switches")
 
-Hillside is provided as gerber and KiCad files for ordering the PCB, build documentation, and QMK and ZMK firmware files.
+Hillside is provided as KiCad files, zip files of the latest gerber release and for ordering the PCB, 
+  build documentation, and QMK and ZMK firmware files.
 See the [README](https://github.com/mmccoyd/hillside) for Hillside's features, firmware access, and rationale.
 
 ## KiCad 6
 
-The dev branch has updates that migrate the project to KiCad 6
- and some cleanups enabled by that.
-I'm not ready to cut a version number with the changes 
-  but will eventually and will add a new gerber release.
-Any move to KiCad 6 is a one-way transition because of its new file format.
+The dev branch has updates that migrate the project to KiCad 6,
+ some cleanups enabled by that and some tweaks of the edge cuts.
+I'm building and testing those changes now and should make a release of them soon.
 
 ## PCB Manufacturing
 The gerber and drill files to send to a manufacturer are
-  [here](https://github.com/mmccoyd/hillside/tree/master/kicad/gerber_hillside/).
+  under [releases](https://github.com/mmccoyd/hillside/releases) 
+  and in the commits history.
 If you would like to make changes, the KiCad 5.1.10 files are
   [here](https://github.com/mmccoyd/hillside/tree/master/kicad/).
 The latest KiCad, v5.1.12,
