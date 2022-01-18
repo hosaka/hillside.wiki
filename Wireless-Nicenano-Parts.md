@@ -13,5 +13,5 @@ You do not _need_ the power switch and decoupling capacitor if you want to solde
 
 
 - The battery leads are soldered to the board, so it does not need a connector.
-- The power switch is double pole double throw as the double pole mount is sturdier; this model is also symmetric, which is important for a reversible board. The listed switch is side activated, there is a JS Series top activated one with an identical footprint that would work fine as well (part JS202011AQN).
+- The power switch is double pole double throw as the double pole mount is sturdier; this model is also symmetric, which is important for a reversible board. The listed switch is side activated, there is a JS Series top activated one with an identical footprint that would work fine as well (part JS202011CQN).
 - The capacitors only need to handle 3.7v, but a bit more capable is rarely bad.
