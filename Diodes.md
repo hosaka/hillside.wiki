@@ -44,5 +44,6 @@ For more general information about diode testing,
  how to test using resistance if your multimeter lacks a diode test, 
  or if you have uncommon germanium diodes,
 see [How to Test Diodes with a Digital Multimeter](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-diodes). 
+This [tutorial](https://learn.sparkfun.com/tutorials/diodes/all) has more general information about them.
 
 Next: [Socket MCU](Socket%20MCU)
