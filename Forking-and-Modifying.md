@@ -10,11 +10,12 @@ The long answer breaks down into KiCad, the design and you.
 
 ## KiCad
 
-KiCad does not support selecting several elements, moving them a bit, and having all their connections stretched to fit the new location. At least that I have seen. I've mostly found you need to move the switch or component and then move the traces to the new location or delete the near-by old trace segments and recreate new ones. So it may be best to think of "modify part of the board" as "move the switch where you want, delete the orphaned bits of traces, and recreate them to the new spot".
+KiCad does not support selecting several elements, moving them a bit, and having all their connections stretched to fit the new location. Mostly you need to move the switch or component and then move the traces to the new location or delete the near-by old trace segments and recreate new ones. So it may be best to think of "modify part of the board" as "move the switch where you want, delete the orphaned bits of traces, and recreate them to the new spot".
 
 I would read the docs so you know what options you have for moving things around. Particularly drag vs grab for traces. There is good support for editing, but knowing what KiCad supports your doing will be less frustrating than just trying to blindly click on and move things.
 
-Note: The new KiCad version 6 is coming out soon-ish and is nicer in a few, but not drastic, ways, but it is not yet stable. It also uses a different file structure. On my list is migrating to it and updating the source here as a clean no-feature-change migration.
+Note: The new KiCad version 6 is nicer by dragging the closest trace with you. 
+The dev branch has been migrated to KiCad 6 and will become master soon, the parts pushed will only be added to.
 
 ## This design
 
@@ -28,7 +29,7 @@ Hillside complexities that would be easy to remove, with matching changes to the
 - Encoder: The extra ring finger key can be an encoder, which some like for scrolling or volume control. The two traces for that run halfway up and across the board to reach the MCU.
 - Haptic header: Allowing for a haptic feedback board adds the row of header pins below the MCU, a mount point for it to the right of the MCU, and more generally the two I2C resistors and traces to the right of the MCU. And the routing challenges that header adds to traces in that area. You could nix them as desired.
 - Trackball mounts: The two mount points below the MCU provide the physical option of mounting a trackball board, though it would need to be hand wired into the above haptic header pins. Remove them as desired.
-- Stitching vias: There are many vias that do nothing more than connect the top copper layer to the bottom copper layer, allowing otherwise islands to be connected to the rest. Though those layers are ground planes, most of the board makes no use of the ground plane. They could removed or moved.
+- Stitching vias: There are a few vias that connect the top copper layer to the bottom copper layer to ensure a ground path for the LEDs. They could moved around as needed.
 
 Complexities that would be hard to undo:
 - Common cathode diodes: Hillside uses diode packages that have two inputs and a shared output. This simplifies the soldering work but complicates the traces a little. No longer is each row one trace that touches the output of a diode at each column. Instead the trace to the MCU is connected to only half as many diode package outputs. Inputs from two switches/columns go into that diode package, so there are are a few instances of go left before you later go right. Finding spots to put the diodes for the thumb arc was complicated by the clutter of the LEDs. That is why there are two thumb row diodes up in the alpha area, with associated traces to reach them.  Undoing this would be involve rewiring most of board.
@@ -38,4 +39,4 @@ Complexities that would be hard to undo:
 
 For the parts above where you looked at things and thought "Yeah, that makes sense or is clear", modifying should be fairly straight forward. For the parts where your eyes rolled back in your head trying to grasp sixteen new things, playing around with those bits might be a bigger undertaking.
 
-Your best friends in making changes are small incremental changes that go from one design that passes the design rules checks to a new one that also passes them and then checking that new change in locally before making more changes.
+Your best friends in making changes are small incremental changes that go from one design that passes the design rules checks to a new one that also passes them. When the little bit of new thing passes, check that change in locally before making more changes.
