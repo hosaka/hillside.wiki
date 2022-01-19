@@ -7,7 +7,7 @@ Here are some references for those new to KiCad and keyboard design.
 - [KiCad Info](https://forum.kicad.info)
 - [KiCad Tutorials](https://forum.kicad.info/tag/tutorial)
 
-Designing to make manufacturing easier or more reliable is a good thing. 
+- Design for manufacturing to be easier or more reliable is a good thing. 
 Keyboards do not often push the limits, but here is one manufactures guides on that.
 [EuroCircuits PCB Design Guidelines](https://www.eurocircuits.com/pcb-design-guidelines/)
 Their rules and guides are not the same as others, but they did a good job of laying them out to help understand the possible issues.
