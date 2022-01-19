@@ -11,3 +11,5 @@ Designing to make manufacturing easier or more reliable is a good thing.
 Keyboards do not often push the limits, but here is one manufactures guides on that.
 [EuroCircuits PCB Design Guidelines](https://www.eurocircuits.com/pcb-design-guidelines/)
 Their rules and guides are not the same as others, but they did a good job of laying them out to help understand the possible issues.
+
+- Socketing a Microcontroller: Our guide already illustrates that, but filterpaper has a nice guide as well: [Visual Guide to socket a Microcontroller](https://filterpaper.github.io/socket-mcu)
