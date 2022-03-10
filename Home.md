@@ -117,3 +117,5 @@ The build links to the right will step you through
 A sure way to check is to match up the pin labels on the MCU
  with the hole labels on the side of the board you are putting the MCU on,
  the current top side.
+
+If you are breaking off the outer columns for a 5 column board, the center break-off connector does not always break straight. It can sometimes break in toward the two vias there. Which is fine functionally, but not great aesthetically. I would reinforce the 'board' side of the center connector with say some pliers with some paper between them and the board. After using wire cutters on the two outer connectors to sever them and scoring across the center connector on both sides with a knife.
