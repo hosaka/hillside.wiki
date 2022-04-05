@@ -7,7 +7,7 @@ The recommended steps are:
 
 For the Hillside 48:
 
-2) Score and then bend the center tab until it breaks. 
+2) Score and then bend the center tab until it breaks. The center break-off connector does not always break straight. It can sometimes break in toward the two vias there. Which is fine functionally, but not great aesthetically. I would reinforce the 'board' side of the center connector with say some pliers with some paper between them and the board.
 3) File or sand down any excess.
 
 For the Hillside 56 and 52:
