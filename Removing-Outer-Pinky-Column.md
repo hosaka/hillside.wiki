@@ -3,7 +3,7 @@ If you would rather have five columns per side instead of six,
 If you already soldered switches on, removing the center one will make this easier.
 The recommended steps are: 
 
-1) Snip the outer solid vertical tabs connecting the outer pinky column to the rest of the board. Making the cut in the center of the tab and then filing down any nub remaining is the cleaner method. Cutting very close to the main board edge often creates splinters in the main board surface and edge. 
+1) Snip the outer solid vertical tabs connecting the outer pinky column to the rest of the board. Making the cut in the center of the tab and then filing down any nub remaining is the cleaner method. Cutting very close to the main board edge often creates splinters in the main board surface and edge. Adding a second cut closer to the outer pinky column opens up a larger gap and will make the later bend step easier. 
 
 For the Hillside 48:
 
