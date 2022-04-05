@@ -2,9 +2,10 @@ If you would rather have five columns per side instead of six,
   you can remove the outer pinky column. 
 The recommended steps are: 
 
-1) Snip the outer solid vertical tabs connecting the outer pinky column to the rest of the board. Making the cut in the center of the tab and then filing down any nub remaining is the cleaner method. Trying to cut very close to the main board edged often splinters into more of the board surface. 
+1) Snip the outer solid vertical tabs connecting the outer pinky column to the rest of the board. Making the cut in the center of the tab and then filing down any nub remaining is the cleaner method. Trying to cut very close to the main board edge often creates splinters in the main board surface and edge. 
 
 For the Hillside 48:
+
 2) Score and then bent the center tab until it breaks. 
 3) File or sand down any excess.
 
