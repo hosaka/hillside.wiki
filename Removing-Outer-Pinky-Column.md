@@ -12,7 +12,7 @@ For the Hillside 48:
 For the Hillside 56 and 52:
 
 2) Snip the two outer horizontal tabs within the outer pinky column.
-3) Bend the upper half of the outer pinky column to break the inner horizontal tab. Repeat for the lower half of the outer pinky column. This exposes access to the two middle vertical tabs.
+3) Bend the upper half of the outer pinky column to break the inner horizontal tab. Repeat for the lower half of the outer pinky column. Now the two middle vertical tabs can be reached with cutters.
 4) Snip the two middle vertical tabs connecting what remains of the outer pinky column to the rest of the board.
 5) File down any excess.
 
