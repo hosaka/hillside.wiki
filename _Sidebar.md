@@ -4,7 +4,8 @@
 - [Tools and Parts](Tools%20and%20Parts)
 - [Tenting and Optional Parts](Tenting%20and%20Optional%20Parts)
 - [Wireless Nice!nano Parts](Wireless%20Nicenano%20Parts)
-- [Tools and Parts](Tools%20and%20Parts)
+- [Removing Pinky Column](Removing%20Pinky%20Column)
+
 ### Build
 - [Flash MCU](Flash%20MCU)
 - [LEDs (Optional)](LEDs%20(Optional))
