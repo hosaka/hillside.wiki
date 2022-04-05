@@ -17,6 +17,7 @@
 - [Test](Test)
 - [Switches](Switches)
 - [Keycaps](Keycaps)
+- [Troubleshooting](Troubleshooting)
 
 ### Modifying
 - [Forking and Modifying](Forking%20and%20Modifying)
