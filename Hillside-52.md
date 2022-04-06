@@ -1,4 +1,4 @@
-Building the Hillside 52 PCBs is very similar to building the Hillside 48 PCBs.
+Building the Hillside 52 PCBs is nearly identical to building the Hillside 48 PCBs.
 The instructions for the Hillside 48 can be followed with the below additions:
 
 - On the board that will be the left side, you need to solder closed the jumper labeled Left_Board. This will allow either half to be plugged into the computer and still know which is the left and right halves. 
