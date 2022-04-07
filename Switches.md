@@ -25,7 +25,7 @@ Now solder from the back.
 
 ![Soldering melt solder on pad](image/switch_melt_pad.jpg "Soldering melt solder on hot pad and pin")
 
-- The solder wire is removed before too much soleder is added.
+- The solder wire is removed before too much solder is added.
 
 ![Soldering remove wire before too much solder added](image/switch_remove_solder.jpg "Soldering removing solder wire")
 
