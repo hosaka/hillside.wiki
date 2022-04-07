@@ -1,4 +1,4 @@
-Hillside 52 and 56 allow the addition of Mill-Max switch hot swap sockets. Any of the below sockets work, a key difference is how thin the lip about the PCB is and thus how flat the switches sit on the PCB. 
+Hillside 52 and 56 support using Mill-Max hot swap sockets for the switches. Any of the below sockets work, a key difference is how thin the lip about the PCB is and thus how flat the switches sit on the PCB. 
 
 
 - 3305
