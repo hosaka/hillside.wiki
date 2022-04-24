@@ -1,6 +1,7 @@
 ### [Home](Home)
 
 ### Keymap
+- [Hillside 52 Keymap](Hillside%2052%20Keymap)
 
 ### Preparation
 - [Tools and Parts](Tools%20and%20Parts)
