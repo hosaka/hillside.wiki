@@ -8,6 +8,7 @@ Some of its key features are:
 - Comfortable modifier and function or symbol combinations on the non-base layers using modifiers on the home row of the symbol and number/function layers.
 - A layer with both navigation and editing keys to make document editing easier. - QWERTY, Colemak-DH and Dvorak base layer options.
 
+![Keymap three main layers](image/keymap/hill52_summary.png "Keymap three main layers")
 
 ## Base Layer
 
