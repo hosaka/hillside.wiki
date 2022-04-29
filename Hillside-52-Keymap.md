@@ -43,11 +43,11 @@ Holding down the Nav/Edit key accesses the navigation, editing, number and funct
 
 ## Keyboard Adjust Layer
 
-Simultaneously holding down the Nav/Edit and Num keys enables keys to adjust keyboard settings:
+Simultaneously holding down the Sym and Nav/Edit keys enables keys to adjust keyboard settings:
 
 - The base layer can be set to QWERTY, Colemak-DH or Dvorak, although the keyboard reverts to QWERTY each time it is plugged in.
-- Alt/option and GUI/command can be swapped for mac users or restored to the windows norm. This setting persists over power loss.
-- The backlight LEDs can be enabled, disabled, and controled. These settings also persist over power loss.
+- Alt/option and GUI/command can be swapped for mac users or restored to the windows norm.
+- The backlight LEDs can be enabled, disabled, and controlled.
 - Reset allows loading new firmware, such as for keymap changes.
 
 ## Make it Yours
