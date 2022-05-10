@@ -106,4 +106,5 @@ If you want, you can now test that the diodes and LEDS are soldered correctly
 Or you can add the reset switch and TRRS jacks first,
   and then test the two sides connected.
 
-Next: [Reset (Optional)](Reset%20(Optional))
+Next: [Wireless (Optional)](Wireless%20(Optional))
+
