@@ -15,6 +15,7 @@
 - [Resistors (Optional)](Resistors%20(Optional))
 - [Diodes](Diodes)
 - [Socket MCU](Socket%20MCU)
+- [Wireless (Optional)](Wireless%20(Optional))
 - [Reset (Optional)](Reset%20(Optional))
 - [TRRS](TRRS)
 - [Test](Test)
