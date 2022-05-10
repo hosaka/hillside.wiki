@@ -17,7 +17,7 @@ The pads at the bottom end of the MCU give more clearance between
  the battery's circuitry bump and the MCU's USB bump.
 
 Place the battery between the MCU sockets and judge how much you want to trim the wires.
-One approach is to thread the wires through the pad holes, leaving and bending over a bit extra, 
+One approach is threading the wires through the pad holes, leaving and bending over a bit extra, 
 and soldering from the bottom side.
 Going through the pad helps in getting the wires to stay in place while soldering.
 You can always trim a bit more, but you can't untrim.
