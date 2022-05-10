@@ -16,6 +16,7 @@ They can be wired to the pads along the board edge or to the pads at the bottom 
 The pads at the bottom end of the MCU give more clearance between
  the battery's circuitry bump and the MCU's USB bump.
 
+Next: [Reset (Optional)](Reset%20(Optional))
 Place the battery between the MCU sockets and judge how much you want to trim the wires.
 One approach is threading the wires through the pad holes, leaving and bending over a bit extra, 
 and soldering from the bottom side.
