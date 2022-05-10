@@ -8,7 +8,6 @@
 - [Parts](Parts)
 - [Tenting, Case and Optional Parts](Tenting,%20Case%20and%20Optional%20Parts)
 - [Wireless Nice!nano Parts](Wireless%20Nicenano%20Parts)
-- [Removing Outer Pinky Column](Removing%20Outer%20Pinky%20Column)
 
 ### Build
 - [Flash MCU](Flash%20MCU)
@@ -19,6 +18,7 @@
 - [Reset (Optional)](Reset%20(Optional))
 - [TRRS](TRRS)
 - [Test](Test)
+- [Removing Outer Pinky Column](Removing%20Outer%20Pinky%20Column)
 - [Switches](Switches)
 - [Keycaps](Keycaps)
 - [Troubleshooting](Troubleshooting)
