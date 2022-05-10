@@ -4,6 +4,7 @@
 - [Hillside 52 Keymap](Hillside%2052%20Keymap)
 
 ### Preparation
+- [Soldering Skills](Soldering%20Skills)
 - [Tools and Parts](Tools%20and%20Parts)
 - [Tenting, Case and Optional Parts](Tenting,%20Case%20and%20Optional%20Parts)
 - [Wireless Nice!nano Parts](Wireless%20Nicenano%20Parts)
