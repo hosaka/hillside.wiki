@@ -14,8 +14,7 @@ KiCad does not support selecting several elements, moving them a bit, and having
 
 I would read the docs so you know what options you have for moving things around. Particularly drag vs grab for traces. There is good support for editing, but knowing what KiCad supports your doing will be less frustrating than just trying to blindly click on and move things.
 
-Note: The new KiCad version 6 is nicer by dragging the closest trace with you. 
-The dev branch has been migrated to KiCad 6 and will become master soon, the parts pushed will only be added to.
+KiCad version 6 is nicer by dragging the closest trace with you but it is not trivial.
 
 ## This design
 
