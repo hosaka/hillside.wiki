@@ -21,7 +21,8 @@ One approach is to thread the wires through the pad holes, leaving and bending o
 and soldering from the bottom side.
 Going through the pad helps in getting the wires to stay in place while soldering.
 You can always trim a bit more, but you can't untrim.
-Be careful to not short the wires together while trimming, handling or soldering., trim each wire separately.
+Be careful to not short the wires together while trimming, handling or soldering.
+Trim each wire separately, _not_ together.
 Tinning each wire can help insert through the pad.
 
 
