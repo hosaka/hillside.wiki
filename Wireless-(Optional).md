@@ -27,3 +27,5 @@ Trim each wire separately, _not_ together.
 Tinning each wire can help insert through the pad.
 
 Finally, solder the power switch. 
+
+Next: [Reset (Optional)](Reset%20(Optional))
