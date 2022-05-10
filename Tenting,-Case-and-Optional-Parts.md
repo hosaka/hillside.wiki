@@ -21,6 +21,11 @@ To tent higher or for a desk, an option is a photography magic arm and cheese pl
 | Magic arm | such as [SmallRig 2163](https://www.smallrig.com/smallrig-universal-magic-arm-with-small-ball-head-2163.html) | 2 | Amazon | $13 |
 | Cheese plate | such as [SmallRig 1681](https://www.smallrig.com/smallrig-cheese-plate-1681.html) | 2 | Amazon | $50 |
 
+## Case
+
+For the Hillside 48, there is a [tray case](https://www.thingiverse.com/thing:5381637) created by Chewiedies
+ with flat, legged and tented battery compartment options.
+
 ## Encoders
 
 Alps EC11 or EC12 encoders fit the footprints and are available with matching knobs at various keyboard
