@@ -1,4 +1,4 @@
-For an optional wireless build, there are a few extra steps needed:
+For an optional wireless build, there are a few extra steps:
 
 - the capacitor
 - the battery
