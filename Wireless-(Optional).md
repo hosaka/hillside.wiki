@@ -9,7 +9,7 @@ You can also leave off the TRRS connector if desired.
 I would do all the soldering with the MCU off the board.
 
 First, solder the decoupling capacitor while there are no battery wires in the way.
-It goes along the board edge under the USB connection.
+The capacitor goes along the board edge under the USB connection.
 
 Wiring the battery leads is delicate. 
 They can be wired to the pads along the board edge or to the pads at the bottom end of the MCU.
