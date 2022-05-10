@@ -18,10 +18,10 @@
 - [Reset (Optional)](Reset%20(Optional))
 - [TRRS](TRRS)
 - [Test](Test)
-- [Removing Outer Pinky Column](Removing%20Outer%20Pinky%20Column)
 - [Switches](Switches)
 - [Keycaps](Keycaps)
 - [Troubleshooting](Troubleshooting)
+- [Removing Outer Pinky Column](Removing%20Outer%20Pinky%20Column)
 
 ### Modifying
 - [Forking and Modifying](Forking%20and%20Modifying)
