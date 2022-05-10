@@ -75,7 +75,7 @@ For a wireless Nice!nano build, you will also need a battery, power switch, and 
 
 ## Building
 
-It is highly recommended that you read this entire wiki before starting work.
+It is highly recommended that you read through all the preparation and build pages before starting work.
 
 The build links to the right will step you through
  constructing your board.
