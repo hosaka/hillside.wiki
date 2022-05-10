@@ -5,7 +5,7 @@
 
 ### Preparation
 - [Soldering Skills and Tools](Soldering%20Skills%20and%20Tools)
-- [Tools and Parts](Tools%20and%20Parts)
+- [Parts](Parts)
 - [Tenting, Case and Optional Parts](Tenting,%20Case%20and%20Optional%20Parts)
 - [Wireless Nice!nano Parts](Wireless%20Nicenano%20Parts)
 - [Removing Outer Pinky Column](Removing%20Outer%20Pinky%20Column)
