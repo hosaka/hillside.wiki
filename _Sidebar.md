@@ -5,7 +5,7 @@
 
 ### Preparation
 - [Tools and Parts](Tools%20and%20Parts)
-- [Tenting and Optional Parts](Tenting%20and%20Optional%20Parts)
+- [Tenting, Case and Optional Parts](Tenting,%20Case%20and%20Optional%20Parts)
 - [Wireless Nice!nano Parts](Wireless%20Nicenano%20Parts)
 - [Removing Outer Pinky Column](Removing%20Outer%20Pinky%20Column)
 
