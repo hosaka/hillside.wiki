@@ -23,7 +23,7 @@ To tent higher or for a desk, an option is a photography magic arm and cheese pl
 
 ## Case
 
-For the Hillside 48, there is a [tray case](https://www.thingiverse.com/thing:5381637) created by Chewiedies
+For the Hillside 48, there is a [tray case](https://www.thingiverse.com/thing:5381637) created by chewiedies
  with flat, legged and tented battery compartment options.
 
 ## Encoders
