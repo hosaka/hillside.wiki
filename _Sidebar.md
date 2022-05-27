@@ -18,6 +18,7 @@
 - [Wireless (Optional)](Wireless%20(Optional))
 - [Reset (Optional)](Reset%20(Optional))
 - [TRRS](TRRS)
+- [Accessory Power Jumper](Accessory%20Power%20Jumper)
 - [Test](Test)
 - [Switches](Switches)
 - [Keycaps](Keycaps)
