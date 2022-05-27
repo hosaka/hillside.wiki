@@ -46,7 +46,7 @@ Once you have the wires trimmed, striped, though the pads, and the battery taped
 
 Finally, solder the power switch. It goes just above the upper thumb key with the knob next to the board edge.
 
-If you soldered to the top pads, the board should wind up looking like this. Minus the key caps and switches, which you should wait until after testing to put on. The newer board version offers the lower battery pad option as well, so your board likely has extra battery pads between the MCU and thumb keys, which you may have used.
+Your board should now look like this if you soldered to the top pads. Minus the key caps and switches, which you should wait until after testing to put on. The newer board version offers the lower battery pad option as well, so your board likely has extra battery pads between the MCU and thumb keys, which you may have used.
  
 ![Wireless build](image/build/wireless_battery_in_detail.png "Battery and power complete")
 
