@@ -16,4 +16,4 @@ Take care to not create a solder bridge between the rear pin and the hole next t
 
 ![TRRS soldered from back of board](image/trrs_soldered_back.png "TRRS soldered")
 
-Next: [Accessory Power Jumper](Accessory%20Power%20Jumper)
+Next: [Handedness Jumper](Handedness%20Jumper)

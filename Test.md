@@ -6,45 +6,39 @@ The board halves should now look like this,
 
 ![Board halves with LEDs, diodes, reset, TRRS, sockets, and MCUs all on top](image/socketed_pair.png "Socketed pair of boards with LEDs, diodes, reset, TRRS, and MCUs")
 
-To test the board, the MCU needs to be flashed with the firmware.
+Each MCU needs to be flashed with the firmware before the board can be tested.
 See [QMK](https://docs.qmk.fm/#/newbs) for instructions.
 
-When plugging and unplugging your board, never plug or unplug the TRRS cable with the USB-C connected, you risk shorting out and damaging the MCU! Always disconnect the USB-C before plugging or unplugging the TRRS cable!
+When plugging and unplugging your board, never plug or unplug the TRRS cable with the USB connected to either side.
+The TRRS carries power from one side to the other and you risk shorting out and damaging the MCU! 
+Always disconnect the USB before plugging or unplugging the TRRS cable!
 
-With the default firmware,
-  the left side is the side normally connected to the computer.
-Plug the left side into the computer to test that all the LEDs light and that each key produces
-  a response.
+To test the keyboard, connect the two halfs and connect one via USB to the computer. See the [Handedness Jumper](Handedness%20Jumper) page for which side should be connected to the computer. All of the LEDs should light up in red.
+
+
+![Full board plugged in shorting switch with tweezers](image/testing_both.png "Testing full board")
+
+Test each switch location. 
 To 'press' at each switch, short together the contacts of the footprint with tweezers.
 
 You can see the keypresses with QMK configurator's [key test page](https://config.qmk.fm/#/test/).
 It will flash and color in the keys as you send those keycodes from the keyboard.
 
+The layer switch keys will not produce an immediate response. If everything else works, testing those can usually wait until you add some switches, or you can use two tweezers to short both the layer key and what would normally be an letter key to see that a symbol or number is produced.
+
+
+## Troubleshooting
+
+If things do not work, it may be best to test one side at a time to isolate the issue. Remember that pressing a key may now produce a response on the other half of the keyboard in the mirrored location of that key press.
+
 ![Left board plugged in shorting switch with tweezers](image/testing_one.png "Testing left board")
 
-Once you have tested the left side, test the right.
-If you plug the right side into the computer,
-  that MCU will think it is socketed on the left side of the board,
-  so you will still get letters from the left half.
-This is normal, but will still let you test that the LEDs and switches work.
-
-Now disconnect the right side from the computer.
-With both sides not powered,
-  connected them to each other with the TRRS cable.
-Then reconnect the left side to the computer
-  and test that that both sides send the expected keycodes and all the LEDs work.
-
-![Full board plugged in shorting switch with tweezers](image/testing_both.png "Testing full board")
-
 If you have:
-- a row of switches that does not register,
-    - check the solder connection of that row at the MCU.
-- a column that does not register,
-   - check that column connection at the MCU.
-- scattered single switches that do not register,
-  - check the solder connection for the diodes of those switches.
-- right side does not register when connected to the left,
-   - check the TRRS connections.  
+
+- A row of switches that does not register: check the solder connection of that row at the MCU.
+- A column that does not register: check that column connection at the MCU.
+- Scattered single switches that do not register: check the solder connection for the diodes of those switches.
+- Right side does not register when connected to the left: check the TRRS connections.  
 
 See the [schematic](https://github.com/mmccoyd/hillside) for how the switch rows and columns are numbered and connected to pins on the MCU.
 

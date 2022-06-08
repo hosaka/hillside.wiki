@@ -1,32 +1,39 @@
-Hillside is a split ergonomic keyboard
-  with 3x6+4+2 choc-spaced keys with the Ferris' aggressive stagger,
-  a longer thumb arc and a break-off pinky column.
-This wiki describes what you need to order and build your board.
+![Hillside Family](image/family/hill_family_600.png "Keyboard with Nice!nano and switches")
 
-![Keyboard with Nice!nano and switches](image/nice_pair_stacked.png "Keyboard with Nice!nano and switches")
-
+This wiki describes how to order and build the 
+Hillside family of split ergonomic keyboards. 
+See the [README](https://github.com/mmccoyd/hillside) for the Hillside features, firmware access and rationale.
 Hillside is provided as KiCad files, zips of the files for ordering the PCB, 
   build documentation, and QMK and ZMK firmware files.
-See the [README](https://github.com/mmccoyd/hillside) for Hillside's features, firmware access, and rationale.
+
+Building a Hillside involves some soldering skills and tools, having the PCBs created, ordering parts, and assembly.
+
+## Soldering Skills and Tools
+
+You need decent small electronics soldering skills and a _temperature controlled_ iron.
+The through-hole parts are easy with good soldering technique.
+The SMT parts require a more careful touch but are the larger and easier SMT sizes.
+See [Soldering Skills and Tools](./Soldering%20Skills%20and%20Tools) for some useful guides and videos.
+A bad solder job will increase your frustration and likely require debugging.
+A good clean solder job is likely to lead to a trouble-free assembly.
 
 ## PCB Manufacturing
-The gerber and drill files to send to a manufacturer are
+
+The PCB gerber and drill files to send to a PCB manufacturer are
   under [releases](https://github.com/mmccoyd/hillside/releases) 
   and in the commits history.
-If you would like to make changes, the KiCad 5.1.10 files are
-  [here](https://github.com/mmccoyd/hillside/tree/master/kicad/).
-The latest KiCad, v5.1.12,
-  loads the KiCad files and plots gerber files,
-  though I have not manufactured and tested with that version.
+If you would like to make changes, 
+  the KiCad files are in the specific board directories
+  [here](https://github.com/mmccoyd/hillside/).
 
 To order,
-  just upload to a [PCB manufacturer](https://pcbshopper.com/)
-  the gerber file zip from the
-  [current release](https://github.com/mmccoyd/hillside/releases).
-I used [JLCPCB](https://jlcpcb.com) for the final prototype
- and [AllPCB](https://allpcb.com) for earlier ones
+  upload to a [PCB manufacturer](https://pcbshopper.com/)
+  the [latest release](https://github.com/mmccoyd/hillside/releases)
+   of that board's gerber files.
+I have used both [JLCPCB](https://jlcpcb.com)
+ and [AllPCB](https://allpcb.com) 
  with settings of: 10mil trace, 0.4mm min drill hole/via size, 2 layers,
- 1.6mm board, 1oz copper, and 98 x 137mm size.
+ 1.6mm board, 1oz copper. See the board details for the PCB size.
 
 One thing that the fab might ask about is within the encoder footprint 
   along the bottom of the board.
@@ -46,15 +53,6 @@ The fabrication cost is around $11 plus $13 to $27 shipping
  (for five PCBs or two and a half keyboards)
  for a board with a simple solder mask and finish.
 
-## Soldering Skills and Tools
-
-You need decent small electronics soldering skills and a _temperature controlled_ iron.
-The through-hole parts are easy with good soldering technique.
-The SMT parts require a more careful touch but are larger and easier SMT sizes.
-See [Soldering Skills and Tools](./Soldering%20Skills%20and%20Tools) for some useful guides and videos.
-A bad solder job will increase your frustration and likely require debugging.
-A good clean solder job is likely to lead to a trouble-free assembly.
-
 
 ## Parts
 
@@ -71,8 +69,14 @@ For a wireless Nice!nano build, you will also need a battery, power switch, and 
 
 It is highly recommended that you read through all the preparation and build pages before starting work.
 
+Building your board differs very little between the Hillside models.
+It differs mainly in the number of diodes, switches and keys
+ and their locations. 
+The build guide images were created for the Hillside 48, 
+  but the required steps are the same for all Hillside boards.
+
 The build links to the right will step you through
- constructing your board.
+ constructing your board. 
 
 **All components go on the top side of the board.**
 (Well, you could put the diodes on the bottom instead,

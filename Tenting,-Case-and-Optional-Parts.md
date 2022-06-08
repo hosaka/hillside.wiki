@@ -45,4 +45,4 @@ If you'd like tactile feedback of keypresses or modes, you can mount a haptic bo
 I used a spacer that is 5.0mm in diameter, [732-12827-ND](https://www.digikey.com/en/products/detail/970060154/732-12827-ND/9488531). But wider clearance from the MCU pins is good, so the spacer listed above is 4.5mm in diameter. The 6mm vertical clearance between boards worked well with a socketed MCU, but it is possible that a 5mm clearance could also. UPDATE
 
 ## Trackball
-The mount holes around the upper thumb key are intended for the Pimoroni trackball, though I have not tried it yet. You would need to hand wire it to the I2C header that was laid out for the haptic feedback.
+The Hillside 48 has mount holes around the upper thumb key for an optional Pimoroni trackball, though I have not tried it. It is a very coarse resolution trackball. You would need to hand wire it to the I2C header that was laid out for the haptic feedback.

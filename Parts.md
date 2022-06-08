@@ -1,18 +1,22 @@
 # Parts
 
 The parts to create the keyboard are described below.
+A few extra of the smaller parts is a good idea
+ as sometimes things go wrong or get lost,
+ especially diodes and LEDs.
+
 In many cases just the footprint and specification matters, e.g. SOT-23 and BAV70, not the exact part or source.
 I've listed the specification and footprint but also specific parts and sources that I used or that seem like good choices. 
 The sources are mostly focused on the USA, where I am.
 
 ## Board Hardware
 
-At its core, the board needs MCUs, diodes, TRRS jacks and optionally reset switches.
+At its core, the board needs MCUs, diodes, TRRS jacks and optionally reset switches. The models differ in how many diodes they use: 24, 28 or 30 for the Hillsides 48, 52 and 56.
 
 | Part  | Type  | Count | US Shops  | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
 | MCU    | ProMicro, Elite-C, Nice!nano | 2 |  [Keebio](https://keeb.io/collections/diy-parts/products/elite-c-low-profile-version-usb-c-pro-micro-replacement-atmega32u4), [MKUltra](https://mkultra.click/elite-c-v4/), [LittleKeyboards](https://www.littlekeyboards.com/collections/mcus/products/elite-c-v3)   | $36  |
-| Diodes |  BAV70 SOT-23 | 24  | [Digi-Key](https://www.digikey.com/en/products/detail/panjit-international-inc/BAV70-AU-R1-000A1/14660844), [Mouser](https://www.mouser.com/ProductDetail/Toshiba/BAV70LM?qs=BZBei1rCqCActe0RKyHdcw%3D%3D)  | $5 |
+| Diodes |  BAV70 SOT-23 | 24, 28 or 30  | [Digi-Key](https://www.digikey.com/en/products/detail/panjit-international-inc/BAV70-AU-R1-000A1/14660844), [Mouser](https://www.mouser.com/ProductDetail/Toshiba/BAV70LM?qs=BZBei1rCqCActe0RKyHdcw%3D%3D)  | $5 |
 | TRRS Jack | MJ-4PP-9 or PJ-320A | 2 | [MKUltra](https://mkultra.click/pj-320a-3-5mm-trrs-jack/), [Keebio](https://keeb.io/products/trrs-jack-3-5mm), [Amazon](https://www.amazon.com/uxcell-Connector-Female-Socket-PJ-320A/dp/B07KY8NMD5) | $1 |
 | Reset Switch  | 5.2 x 5.2 mm | 2 | Alps SKQG at [Mouser](https://www.mouser.com/ProductDetail/Alps-Alpine/SKQGAFE010?qs=N5Jky1br14NfR%252BVUVAoP9A%3D%3D), COMAX at [Digi-Key](https://www.digikey.com/en/products/detail/apem-inc/MJTP1117/1795496), [SparkFun](https://www.sparkfun.com/products/8720)| $1 |
 
@@ -79,8 +83,8 @@ You'll need switches, keycaps, a USB cable to your computer, and a common TRS ca
 
 | Part  | Type  | Count | US Shops  | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
-| Switches | Choc v1 | 48 |  [MKUltra](https://mkultra.click/choc-switches), [LittleKeyBoards](https://www.littlekeyboards.com/collections/keyboard-switches), [MechanicalKeyboards](https://mechanicalkeyboards.com/shop/index.php?l=product_detail&p=6340), [SplitKB](https://splitkb.com/collections/switches-and-keycaps/products/kailh-low-profile-choc-switches)  | $33 |
-| Keycaps | Choc v1 | 48 |  MBK: <br>-MKUltra ([black/white](https://mkultra.click/mbk-choc-keycaps), [dyed colors](https://mkultra.click/mbk-colors/), [factory colors](https://mkultra.click/mbk-factory-colors/)) <br> -LittleKeyboards([black/white big kit](https://www.littlekeyboards.com/collections/new-products/products/mbk-choc-low-profile-keycaps), Legend, Glow) <br> -SplitKB ([colors](https://splitkb.com/collections/switches-and-keycaps/products/coloured-blank-mbk-choc-low-profile-keycaps)) <br> MoErgo POM: [SplitKB](https://splitkb.com/collections/switches-and-keycaps/products/moergo-mcc-profile-1u-keycap), [MKUltra](https://mkultra.click/moergo-mcc-pom-1u-keycap/) <br>Artisan: [Asymplex](https://www.asymplex.xyz/category/choc)    | $19 |
+| Switches | Choc v1 | 48, 52 or 56 |  [MKUltra](https://mkultra.click/choc-switches), [LittleKeyBoards](https://www.littlekeyboards.com/collections/keyboard-switches), [MechanicalKeyboards](https://mechanicalkeyboards.com/shop/index.php?l=product_detail&p=6340), [SplitKB](https://splitkb.com/collections/switches-and-keycaps/products/kailh-low-profile-choc-switches)  | $33 |
+| Keycaps | Choc v1 | 48, 52 or 56 |  MBK: <br>-MKUltra ([black/white](https://mkultra.click/mbk-choc-keycaps), [dyed colors](https://mkultra.click/mbk-colors/), [factory colors](https://mkultra.click/mbk-factory-colors/)) <br> -LittleKeyboards([black/white big kit](https://www.littlekeyboards.com/collections/new-products/products/mbk-choc-low-profile-keycaps), Legend, Glow) <br> -SplitKB ([colors](https://splitkb.com/collections/switches-and-keycaps/products/coloured-blank-mbk-choc-low-profile-keycaps)) <br> MoErgo POM: [SplitKB](https://splitkb.com/collections/switches-and-keycaps/products/moergo-mcc-profile-1u-keycap), [MKUltra](https://mkultra.click/moergo-mcc-pom-1u-keycap/) <br>Artisan: [Asymplex](https://www.asymplex.xyz/category/choc)    | $19 |
 | TRS or TRRS cable | 3.5mm  | 1 | [TripLite](https://www.tripplite.com/3.5mm-mini-stereo-audio-cable-for-microphones-speakers-headphones-male-1-ft~P312001) (angled or straight plastic, one foot), Keebio(straight brass, metal sleeved, three foot), ZapCables(custom, metal jack), Mouser [SparkFun](https://www.sparkfun.com/products/14163) (plastic 90, one foot)| $7 |
 | USB-C cable |    | 1 | Your choice, but the [Boardsource](https://boardsource.xyz/store/5f2ef9f22bf5e8714a60f62f) silicon one is very flexible.  |  $12 |   
 
