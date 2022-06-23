@@ -2,6 +2,7 @@
 
 ### Keymap
 - [Hillside 52 Keymap](Hillside%2052%20Keymap)
+- [QMK .json Pretty-Print Script](QMK%20.json%20Pretty-Print%20Script)
 
 ### Preparation
 - [Soldering Skills and Tools](Soldering%20Skills%20and%20Tools)
