@@ -1,59 +1,74 @@
-For easier initial use, this keymap follows the layout of larger keyboards where possible. 
-It is a starting point for you to tweak over time to better suit your preferences. You can easily customize it with the QMK configurator.
+For easier initial use, this keymap follows the layout of more standard keyboards where possible. It is a starting point for you to tweak over time to suit your preferences better. You can easily customize it with the [QMK configurator](https://config.qmk.fm/#/handwired/hillside/52/LAYOUT).
 
 Some of its key features are:
 
 - An inverted-T arrow cluster on the base layer.
-- Numbers and symbols along the top row of their layers, for familiarity.
+- Numbers and symbols along the top row of their layers for familiarity.
 - Comfortable modifier and function or symbol combinations on the non-base layers using modifiers on the home row of the symbol and number/function layers.
-- A layer with both navigation and editing keys to make document editing easier. - QWERTY, Colemak-DH and Dvorak base layer options.
-
-![Keymap three main layers](image/52/keymap/hill52_summary.png "Keymap three main layers")
+- A layer with both navigation and editing keys allows document editing without leaving the layer.
+- QWERTY, Colemak-DH and Dvorak base layer options.
 
 ## Base Layer
 
-The base layer provides a very standard key layout with four differences: 
-- Numbers, functions and most symbols are accessed with number and symbol shift keys.
-- The arrow keys push a symbol key to the upper thumb.
-- Escape and caps lock are lower down.
-- The left thumb has a shift key that affects the next key pressed. So to get 'A', press and release the thumb shift key, press 'a'. You can also hold the key down and it will work like a normal shift key, and there are still normal shift keys at either end of the keyboard. 
+![Base QWERTY layer](https://imgur.com/rZC24AHh.png)
 
-The default layout is QWERTY with alternatives of Dvorak and Colemak-DH and the alt/option and the win/command key locations are swappable for windows or mac.
+The base layer provides a very standard key layout with four differences:
+
+- Numbers, functions and most symbols are accessed with number and symbol shift keys.
+- Escape is on the bottom row.
+- The left thumb has a shift key that affects the next key pressed. So to get 'A', press and release the thumb shift key, press 'a'. You can also hold the key down, and it will work like a standard shift key. There are still standard shift keys at either end of the keyboard.
+- The Menu and AltGr keys are on a layer.
+
+The default layout is QWERTY with alternatives of Dvorak and Colemak-DH, and the alt/option and win/command key locations are swappable for windows or mac.
 
 <details>
 <summary>Details of Dvorak and Colemak-DH</summary>
 The Dvorak and Colemak-DH base layers have identical non-alpha and non-symbol keys as the QWERTY base layer.
+
+![Base Dvorak layer](https://imgur.com/08Y2OMmh.png)
+![Base Colemak layer](https://imgur.com/LpkTIrWh.png)
 </details>
 
+
 ## Symbol and Media Layer
+
+![Symbol layer](https://imgur.com/6I3JDs3h.png)
+
 Holding down the SYM key accesses the symbol layer:
 
-- The symbols not present on the base layer are along the top row and right side similar to a full-size keyboard.
-- Duplicates of the modifier keys are along the left home keys. This allows very comfortable combination of any set of modifiers plus a key on the right side of the board.
+- The symbols not present on the base layer are along the top row and right side, similar to a full-size keyboard.
+- Duplicates of the modifier keys are along the left home keys. This positioning allows a very comfortable combination of any set of modifiers plus a key on the right side of the board.
 - Forward delete is on the upper right, taking backspace's place.
-- The Window OS application menu key is on the bottom right. 
-- The AltGr key affects the next key pressed, so that it can combine with a key on any layer. It changes the meaning of the next key pressed after the AltGr key is pressed and released. For example, to do AltGr-h: press SYM, press and release AltGr, release SYM, press and release h.
+- The Window OS application menu key is on the lower right. 
+- The AltGr key affects the next key pressed so that it can combine with a key on any layer. It changes the meaning of the next key pressed after the AltGr key is pressed and released. For example, to do AltGr-h: press SYM, press and release AltGr, release SYM, press and release h.
 
-## Nav/Edit, Number and Function Layer
+
+## Navigation, Editing, Number and Function Layer
+
+![Navigation layer](https://imgur.com/RUHXXzkh.png)
+
 Holding down the Nav/Edit key accesses the navigation, editing, number and function layer:
 
-- Numbers are along the top row, and function keys are on the bottom row.
-- The arrow keys on the left can be combined with the home row modifiers on the right to easily move around and select text, which can then be cut, copy, and pasted.
+- Numbers are along the top row, and function keys are on the bottom.
+- The arrow keys on the left can be combined with the home row modifiers on the right to easily move around and select text, which can then be cut, copied and pasted.
+- Caps word toggles a mode that capitalizes all letters until something other than a letter, digit, dash, underscore, delete or backspace is typed. The mode also times out five seconds after the last key press.  
 
 
-## Keyboard Adjust Layer
+## Adjust Layer
+
+![Adjust layer](https://imgur.com/nFWD1wKh.png)
 
 Simultaneously holding down the Sym and Nav/Edit keys enables keys to adjust keyboard settings:
 
 - The base layer can be set to QWERTY, Colemak-DH or Dvorak, although the keyboard reverts to QWERTY each time it is plugged in.
 - Alt/option and GUI/command can be swapped for mac users or restored to the windows norm.
 - The backlight LEDs can be enabled, disabled, and controlled.
-- Reset allows loading new firmware, such as for keymap changes.
+- BOOT allows loading new firmware, such as for keymap changes.
 
 ## Make it Yours
 
 If you are coming from a traditional keyboard,
-  with a row-staggered layout and a large set of physical keys,
+  with a large set of physical keys,
   learning to use a column staggered (ergo) and layer-based keyboard,
   which uses layers instead of finger reaches to access numbers, symbols and functions,
   will be an adjustment for your muscle memory and your mental keyboard map.
@@ -67,21 +82,20 @@ A good metaphor is to think of your keymap as a bonsai tree that you tweak sligh
   in response to ideas of how it might serve you better.
 
 Some changes you might consider making:
+
+- If you are on a mac, switch the editing keys from ctrl-x to cmd-x.
 - Put some of your most-used key combinations on the unused keys
   on the symbol layer.
-- Change the shift keys to one-shot shift keys,
-  where pressing and releasing them shifts the next key pressed.
-  That is much easier on your hands than holding them down.
-  Yet they can still be held as usual if desired.
+- Remove the pinkie shift keys and just use the one shot thumb shift key.
 - Instead of holding down the thumb key to keep the symbol layer active,
   you could use a one-shot layer key.
   One-shot modifiers are likely less stress on your hands and may even be faster.
   You would still be able to hold it down instead.
 - Instead of holding down the key for the number layer,
-  you could make it a layer toggle,
-  like caps lock is a capitalization toggle key.
+  you could make it a layer toggle.
 
 Here are some other keymaps for inspiration and ideas:
+
 - The [Ferris default](https://github.com/qmk/qmk_firmware/tree/master/keyboards/ferris/keymaps/default) uses more advanced features as it has far fewer keys to work with.
 - The [Miryoku](https://github.com/manna-harbour/miryoku/tree/master/docs/reference) keymap ensures that all modifiers are comfortably available with each character key.
 - The [Kyria default](https://github.com/qmk/qmk_firmware/tree/master/keyboards/splitkb/kyria/keymaps/default) has different keymap choices.
