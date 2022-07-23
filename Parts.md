@@ -9,6 +9,8 @@ In many cases just the footprint and specification matters, e.g. SOT-23 and BAV7
 I've listed the specification and footprint but also specific parts and sources that I used or that seem like good choices. 
 The sources are mostly focused on the USA, where I am.
 
+If you have the factory do PCBA on the Hillside 46, you do not need to separately order those SMT parts. Those should be the diodes, resistors, capacitors, ESD chip, and possibly the reset switch.
+
 ## Board Hardware
 
 At its core, the board needs MCUs, diodes, TRRS jacks and optionally reset switches. The models differ in how many diodes they use: 24, 28 or 30 for the Hillsides 48, 52 and 56.
@@ -21,6 +23,16 @@ At its core, the board needs MCUs, diodes, TRRS jacks and optionally reset switc
 | Reset Switch  | 5.2 x 5.2 mm | 2 | Alps SKQG at [Mouser](https://www.mouser.com/ProductDetail/Alps-Alpine/SKQGAFE010?qs=N5Jky1br14NfR%252BVUVAoP9A%3D%3D), COMAX at [Digi-Key](https://www.digikey.com/en/products/detail/apem-inc/MJTP1117/1795496), [SparkFun](https://www.sparkfun.com/products/8720)| $1 |
 
 Either the Alps SKQG or a COMAX work as the reset switch.
+
+The Hillside 46 ESD protection uses these additional parts:
+
+| Part  | Type  | Count | US Shops  | Cost  |
+| ---   | ----  | ----:   | --- | ---: |
+| ESD chip | SRV05-4 | 2 |  [DigiKey](https://www.digikey.com/en/products/detail/semtech-corporation/SRV05-4ATCT/2603596), [Mouser](https://www.mouser.com/ProductDetail/Semtech/SRV05-4ATCT?qs=rBWM4%252BvDhIeXn6TwZ0a5VQ%3D%3D)   | $2  |
+| Decoupling capacitor  | SMT 0805 4.7uF 6.3v| 4 | [Mouser](https://www.mouser.com/ProductDetail/Samsung-Electro-Mechanics/CL21A475KPFNNNE?qs=yOVawPpwOwmSlN4VFiPp3g%3D%3D), [Digi-Key](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21A475KPCLNNC/3888075) | $1 |
+
+
+
 
 With parts availability currently uncertain,
 here are 
