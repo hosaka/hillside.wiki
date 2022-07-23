@@ -1,4 +1,4 @@
-You can have the Hillside 46 PCBs fabricated in many places. 
+You can order the Hillside 46 PCBs from many factories.
 Some, such as JLCPCB, can also do PCB Assembly (PCBA), sourcing and soldering all the SMT components for you, 
  saving much detailed hand soldering work.
 
@@ -13,9 +13,9 @@ But it creates five keyboards, which might be more than you want.
 | B | Five PCBs with SMT components on the PCB top.  |  \$24 | Two keyboards. SMT components on the top of the left board and the bottom of the right board. |
 | C | Five PCBs    | \$10 | Two and a half keyboards of PCBs. No components.|
 
-Costs exclude shipping, which might run \$23. (As of July 2022)
+These costs exclude shipping, which might run \$23. (As of July 2022)
 
-Below are how to order in each of these ways.
+Below is how to order in each of these ways.
 
 
 # How to Order Five PCBA Keyboards
