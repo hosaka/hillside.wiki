@@ -1,4 +1,8 @@
-![Hillside Family](image/family/hill_family_600.png "Keyboard with Nice!nano and switches")
+| |  |
+|:-----------|:----------------|
+| ![Hillside 46](https://github.com/mmccoyd/hillside/wiki/image/46/hill46_photo_600.png) | ![Hillside 48](https://github.com/mmccoyd/hillside/wiki/image/48/hill48_600.png) | 
+| ![Hillside 52](https://github.com/mmccoyd/hillside/wiki/image/52/hill52_photo_600.png) | ![Hillside 56](https://github.com/mmccoyd/hillside/wiki/image/family/hill56_600.png) |
+
 
 This wiki describes how to order and build the 
 Hillside family of split ergonomic keyboards. 
@@ -22,12 +26,18 @@ A good clean solder job is likely to lead to a trouble-free assembly.
 The PCB gerber and drill files to send to a PCB manufacturer are
   under [releases](https://github.com/mmccoyd/hillside/releases) 
   and in the commits history.
-If you would like to make changes, 
+If you would like to make changes to the boards, 
   the KiCad files are in the specific board directories
   [here](https://github.com/mmccoyd/hillside/).
 
-To order,
-  upload to a [PCB manufacturer](https://pcbshopper.com/)
+
+### Ordering the Hillside 46
+
+See [Ordering Hillside 46](./Ordering%20Hillside%2046).
+ 
+### Ordering the others
+
+Upload to a [PCB manufacturer](https://pcbshopper.com/)
   the [latest release](https://github.com/mmccoyd/hillside/releases)
    of that board's gerber files.
 I have used both [JLCPCB](https://jlcpcb.com)
