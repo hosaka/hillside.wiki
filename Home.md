@@ -10,7 +10,7 @@ See the [README](https://github.com/mmccoyd/hillside) for the Hillside features,
 Hillside is provided as KiCad files, zips of the files for ordering the PCB, 
   build documentation, and QMK and ZMK firmware files.
 
-Building a Hillside involves some soldering skills and tools, having the PCBs created, ordering parts, and assembly.
+Building a Hillside involves some soldering skills and tools, having the PCBs created, ordering parts, and assembly. For the Hillside 46, the factory can do the SMT part soldering work.
 
 ## Soldering Skills and Tools
 
