@@ -31,7 +31,7 @@ The second involves the same Gerber and BoM files but the position\_bottom file.
 
 Get the Hillside 46 Gerber and PCBA zip from the 
  Hillside [releases](https://github.com/mmccoyd/hillside/releases) page
-or from the [Actions](https://github.com/mmccoyd/hillside/actions) tab most recent Fabricate result, if it has not been released yet.
+or from the [Actions](https://github.com/mmccoyd/hillside/actions) tab most recent Fabricate result (while logged in to GitHub), if it is not on the releases page yet.
 
 Go to [JLCPCB's quote page](https://cart.jlcpcb.com/quote).
 
