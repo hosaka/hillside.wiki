@@ -3,7 +3,14 @@
 # Copyright 2020-2022 Pierre Viseu Chevalier, Michael McCoyd (@pierrechevalier83, @mmccoyd)
 # SPDX-License-Identifier: GPL-2.0-or-later
 
-"""Pretty print keymap.json in more readable row/side organized format."""
+"""Pretty print keymap.json in more readable row/side organized format
+
+Example:
+
+$ ./keyboards/handwired/hillside/json2hill.py --board 52 \
+   --input  <download dir>/default.json >\
+   ./keyboards/handwired/hillside/52/keymaps/default/keymap.json
+"""
 
 import argparse
 import json
@@ -55,9 +62,11 @@ BOARD_NAMES = list(ROW_SIZES)
 indent_level=4 # number of spaces of initial indent per output line
 
 def parse_cli():
-    parser = argparse.ArgumentParser(description='Hillside keymap formatter')
+    parser = argparse.ArgumentParser(
+        description=__doc__,
+        formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--board",
-        default=sys.stdin, help="Short name of the board: "
+        default=sys.stdin, help="Short name/number of the board: "
                         + str(BOARD_NAMES)[1:-1])
     parser.add_argument("--input", type=argparse.FileType('r'),
         default=sys.stdin, help="Input keymap "
