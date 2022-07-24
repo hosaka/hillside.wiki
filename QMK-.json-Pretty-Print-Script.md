@@ -19,11 +19,11 @@ The script is short,
  
 To use the script:
 
-- Download it somewhere convenient, such as ```keyboards/handwired/hillside/```. 
+- Download it somewhere convenient, such as ```keyboards/handwired/hillside/```, or link to it from there.
 - Then feed your downloaded keymap into it and its output into your keymap folder.
 
 ```
-$ cd <script downloaded location>
+$ cd <QMK root folder>
 $ ./keyboards/handwired/hillside/json2hill.py --board 52 \
    --input  <download dir>/default.json >\
    ./keyboards/handwired/hillside/52/keymaps/default/keymap.json
