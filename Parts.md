@@ -120,6 +120,6 @@ More bump-on options: [Hexagons 3.2 or 1.6mm](https://www.mouser.com/ProductDeta
 
 LEDs add some visual feedback of any modes the keyboard is in.
 
-| Part  | Type  | Count | US Shops | Cost  |
+| Part  | Type  | Count | Shops | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
-| LEDs   | SK6812-MINI-E | 10 | [Digi-Key](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512), Keebio, CustomKBD, Adafruit | $3 |
+| LEDs   | SK6812-MINI-E | 10 | [Digi-Key](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512), [Keebio](https://keeb.io/collections/diy-parts/products/sk-6812-mini-e-rgb-leds-12-pack), CustomKBD, [Adafruit](https://www.adafruit.com/product/4960) | $3 |
