@@ -4,7 +4,7 @@ A nice!nano provides a wireless option. A high profile socket is best to provide
 
 You do not _need_ the power switch and decoupling capacitor if you want to solder the battery to the nice!nano directly, but I would recommend using them.
 
-| Part  | Type  | Count | US Shops  | Cost  |
+| Part  | Type  | Count | Shops  | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
 | Nice!nano  |  | 2 | [MKUltru](https://mkultra.click/nice-nano-v2/), [LittleKeyBoards](https://www.littlekeyboards.com/collections/new-products/products/nice-nano) | $50 |
 | Battery  | 301230 110mAh | 2 | [MKUltra](https://mkultra.click/301230-lipo-battery-with-jst-connector/),  | $8|
