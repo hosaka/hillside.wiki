@@ -18,9 +18,9 @@ At its core, the board needs MCUs, diodes, TRRS jacks and optionally reset switc
 | Part  | Type  | Count | US Shops  | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
 | MCU    | ProMicro, Elite-C, Nice!nano | 2 |  [Keebio](https://keeb.io/collections/diy-parts/products/elite-c-low-profile-version-usb-c-pro-micro-replacement-atmega32u4), [MKUltra](https://mkultra.click/elite-c-v4/), [LittleKeyboards](https://www.littlekeyboards.com/collections/mcus/products/elite-c-v3)   | $36  |
-| Diodes |  BAV70 SOT-23 | 24, 28 or 30  | [Digi-Key](https://www.digikey.com/en/products/detail/panjit-international-inc/BAV70-AU-R1-000A1/14660844), [Mouser](https://www.mouser.com/ProductDetail/Toshiba/BAV70LM?qs=BZBei1rCqCActe0RKyHdcw%3D%3D)  | $5 |
+| Diodes |  BAV70 SOT-23 | 24, 28 or 30  | [Digi-Key](https://www.digikey.com/en/products/detail/panjit-international-inc/BAV70-AU-R1-000A1/14660844), [Mouser](https://www.mouser.com/ProductDetail/Toshiba/BAV70LM?qs=BZBei1rCqCActe0RKyHdcw%3D%3D), [LCSC](https://lcsc.com/product-detail/Switching-Diode_Jiangsu-Changjing-Electronics-Technology-Co-Ltd-BAV70_C68978.html) | $5 |
 | TRRS Jack | MJ-4PP-9 or PJ-320A | 2 | [MKUltra](https://mkultra.click/pj-320a-3-5mm-trrs-jack/), [Keebio](https://keeb.io/products/trrs-jack-3-5mm), [Amazon](https://www.amazon.com/uxcell-Connector-Female-Socket-PJ-320A/dp/B07KY8NMD5) | $1 |
-| Reset Switch  | 5.2 x 5.2 mm | 2 | Alps SKQG at [Mouser](https://www.mouser.com/ProductDetail/Alps-Alpine/SKQGAFE010?qs=N5Jky1br14NfR%252BVUVAoP9A%3D%3D), COMAX at [Digi-Key](https://www.digikey.com/en/products/detail/apem-inc/MJTP1117/1795496), [SparkFun](https://www.sparkfun.com/products/8720)| $1 |
+| Reset Switch  | 5.2 x 5.2 mm | 2 | Alps SKQG at [Mouser](https://www.mouser.com/ProductDetail/Alps-Alpine/SKQGAFE010?qs=N5Jky1br14NfR%252BVUVAoP9A%3D%3D), COMAX at [Digi-Key](https://www.digikey.com/en/products/detail/apem-inc/MJTP1117/1795496), [SparkFun](https://www.sparkfun.com/products/8720), [LCSC](https://lcsc.com/product-detail/Tactile-Switches_ALPSALPINE-SKQGAFE010_C202424.html) | $1 |
 
 Either the Alps SKQG or a COMAX work as the reset switch.
 
@@ -28,8 +28,8 @@ The Hillside 46 ESD protection uses these additional parts:
 
 | Part  | Type  | Count | US Shops  | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
-| ESD chip | SRV05-4 | 2 |  [DigiKey](https://www.digikey.com/en/products/detail/semtech-corporation/SRV05-4ATCT/2603596), [Mouser](https://www.mouser.com/ProductDetail/Semtech/SRV05-4ATCT?qs=rBWM4%252BvDhIeXn6TwZ0a5VQ%3D%3D)   | $2  |
-| Decoupling capacitor  | SMT 0805 4.7uF 6.3v| 4 | [Mouser](https://www.mouser.com/ProductDetail/Samsung-Electro-Mechanics/CL21A475KPFNNNE?qs=yOVawPpwOwmSlN4VFiPp3g%3D%3D), [Digi-Key](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21A475KPCLNNC/3888075) | $1 |
+| ESD chip | SRV05-4 | 2 |  [DigiKey](https://www.digikey.com/en/products/detail/semtech-corporation/SRV05-4ATCT/2603596), [Mouser](https://www.mouser.com/ProductDetail/Semtech/SRV05-4ATCT?qs=rBWM4%252BvDhIeXn6TwZ0a5VQ%3D%3D), [LCSC](https://lcsc.com/product-detail/TVS_ProTek-Devices-SRV05-4-P-T7_C85364.html)   | $2  |
+| Decoupling capacitor  | SMT 0805 4.7uF 6.3v| 4 | [Mouser](https://www.mouser.com/ProductDetail/Samsung-Electro-Mechanics/CL21A475KPFNNNE?qs=yOVawPpwOwmSlN4VFiPp3g%3D%3D), [Digi-Key](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21A475KPCLNNC/3888075), [LCSC](https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0805KKX7R5BB475_C520073.html) | $1 |
 
 
 
@@ -103,13 +103,23 @@ You'll need switches, keycaps, a USB cable to your computer, and a common TRS ca
 - You do *not* need a super high speed USB-C cable,
   there is not much traffic from a keyboard to the computer.
 
+## Feet
+
+The simplest 'stand' is flat on a desk, for which some small silicon feet will keep the pin bottoms and your desk separate.
+
+Separating all the pads and pins on the board bottom from anything conductive you might put it on is a good thing. The high tech way is to add a conformal coating. A low tech version of that is Plasti-Dip. Most just add plastic bump-ons or something like a cut-to-fit mouse pad or kitchen drawer lining.
+
+| Part  | Type  | Count | US Shops | Cost  |
+| ---   | ----  | ----:   | --- | ---: |
+| Silicon Feet | 2mm such as 3M SJ5302   | about 16 | Amazon | $8 |
+
+More bump-on options: [Hexagons 3.2 or 1.6mm](https://www.mouser.com/ProductDetail/3M-Electronic-Specialty/SJ-5201-LT.BROWN?qs=fltJrqpyVmUyyECodR4FZw%3D%3D)
+
 # Optional
 
-## Feet and LEDs
 
-The simplest 'stand' is flat on a desk, for which some small silicon feet will keep the pin bottoms and your desk separate. LEDs add some visual feedback of any modes the keyboard is in.
+LEDs add some visual feedback of any modes the keyboard is in.
 
 | Part  | Type  | Count | US Shops | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
 | LEDs   | SK6812-MINI-E | 10 | [Digi-Key](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512), Keebio, CustomKBD, Adafruit | $3 |
-| Silicon Feet | 2mm such as 3M SJ5302   | about 16 | Amazon | $8 |
