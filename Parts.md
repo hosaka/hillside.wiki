@@ -122,4 +122,4 @@ LEDs add some visual feedback of any modes the keyboard is in.
 
 | Part  | Type  | Count | Shops | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
-| LEDs   | SK6812-MINI-E | 10 | [Digi-Key](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512), [Keebio](https://keeb.io/collections/diy-parts/products/sk-6812-mini-e-rgb-leds-12-pack), CustomKBD, [Adafruit](https://www.adafruit.com/product/4960) | $3 |
+| LEDs   | SK6812-MINI-E | 10 | [Digi-Key](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512), [Keebio](https://keeb.io/collections/diy-parts/products/sk-6812-mini-e-rgb-leds-12-pack), CustomKBD, [Adafruit](https://www.adafruit.com/product/4960), [KeyHive](https://keyhive.xyz/shop/rgb-leds) | $3 |
