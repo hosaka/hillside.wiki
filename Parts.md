@@ -15,7 +15,7 @@ If you have the factory do PCBA on the Hillside 46, you do not need to separatel
 
 At its core, the board needs MCUs, diodes, TRRS jacks and optionally reset switches. The models differ in how many diodes they use: 24, 28 or 30 for the Hillsides 48, 52 and 56.
 
-| Part  | Type  | Count | US Shops  | Cost  |
+| Part  | Type  | Count | Shops  | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
 | MCU    | ProMicro, Elite-C, Nice!nano | 2 |  [Keebio](https://keeb.io/collections/diy-parts/products/elite-c-low-profile-version-usb-c-pro-micro-replacement-atmega32u4), [MKUltra](https://mkultra.click/elite-c-v4/), [LittleKeyboards](https://www.littlekeyboards.com/collections/mcus/products/elite-c-v3)   | $36  |
 | Diodes |  BAV70 SOT-23 | 24, 28 or 30  | [Digi-Key](https://www.digikey.com/en/products/detail/panjit-international-inc/BAV70-AU-R1-000A1/14660844), [Mouser](https://www.mouser.com/ProductDetail/Toshiba/BAV70LM?qs=BZBei1rCqCActe0RKyHdcw%3D%3D), [LCSC](https://lcsc.com/product-detail/Switching-Diode_Jiangsu-Changjing-Electronics-Technology-Co-Ltd-BAV70_C68978.html) | $5 |
@@ -26,9 +26,9 @@ Either the Alps SKQG or a COMAX work as the reset switch.
 
 The Hillside 46 ESD protection uses these additional parts:
 
-| Part  | Type  | Count | US Shops  | Cost  |
+| Part  | Type  | Count | Shops  | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
-| ESD chip | SRV05-4 | 2 |  [DigiKey](https://www.digikey.com/en/products/detail/semtech-corporation/SRV05-4ATCT/2603596), [Mouser](https://www.mouser.com/ProductDetail/Semtech/SRV05-4ATCT?qs=rBWM4%252BvDhIeXn6TwZ0a5VQ%3D%3D), [LCSC](https://lcsc.com/product-detail/TVS_ProTek-Devices-SRV05-4-P-T7_C85364.html)   | $2  |
+| ESD chip | SRV05-4 | 2 |  [Digi-Key](https://www.digikey.com/en/products/detail/semtech-corporation/SRV05-4ATCT/2603596), [Mouser](https://www.mouser.com/ProductDetail/Semtech/SRV05-4ATCT?qs=rBWM4%252BvDhIeXn6TwZ0a5VQ%3D%3D), [LCSC](https://lcsc.com/product-detail/TVS_ProTek-Devices-SRV05-4-P-T7_C85364.html)   | $2  |
 | Decoupling capacitor  | SMT 0805 4.7uF 6.3v| 4 | [Mouser](https://www.mouser.com/ProductDetail/Samsung-Electro-Mechanics/CL21A475KPFNNNE?qs=yOVawPpwOwmSlN4VFiPp3g%3D%3D), [Digi-Key](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21A475KPCLNNC/3888075), [LCSC](https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0805KKX7R5BB475_C520073.html) | $1 |
 
 
