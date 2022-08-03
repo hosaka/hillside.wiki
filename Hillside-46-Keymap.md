@@ -1,5 +1,3 @@
-# Hillside 46 Default Keymap
-
 For easier initial use, this keymap follows the layout of more standard keyboards where possible. It is a starting point for you to tweak over time to suit your preferences better. You can easily customize it with the [QMK configurator](https://config.qmk.fm/#/handwired/hillside/46/LAYOUT).
 
 Some of its key features are:
