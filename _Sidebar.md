@@ -5,6 +5,7 @@
 
 ### Keymap
 - [Hillside 52 Keymap](Hillside%2052%20Keymap)
+- [Hillside 46 Keymap](Hillside%2046%20Keymap)
 - [QMK .json Pretty-Print Script](QMK%20.json%20Pretty-Print%20Script)
 
 ### Preparation
