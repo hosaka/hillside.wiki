@@ -29,9 +29,6 @@ The first involves the Gerber zip and the PCBA folder BoM and the top\_boards fi
 The second involves the same Gerber and BoM files but the bottom\_boards file.
 
 Get the Hillside 46 Gerber and PCBA zip from the
- [Actions](https://github.com/mmccoyd/hillside/actions) tab 
- most recent Fabricate result (while logged in to GitHub).
-Once officially released, these will be on the 
  Hillside [releases](https://github.com/mmccoyd/hillside/releases) page.
 
 Go to [JLCPCB's quote page](https://cart.jlcpcb.com/quote).
