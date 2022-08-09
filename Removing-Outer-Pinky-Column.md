@@ -1,7 +1,12 @@
 If you would rather have five columns per side instead of six, 
   you can remove the outer pinky column. 
 If you already soldered switches on, removing the center one will make this easier.
-Using a pair of flush cut pliers, the recommended steps are: 
+
+USE EYE PROTECTION WHILE DOING THIS.
+
+After removing the outer column, you can touch up the new board edge with a file and marker.
+
+Using a pair of flush cut pliers, and cutting near the joint of the pliers for leverage, the recommended steps are:
 
 ## Hillside 52 and 56
 
@@ -12,6 +17,21 @@ Using a pair of flush cut pliers, the recommended steps are:
 3. Cut along the two lines marked 3, similar to how it was done for 1.
 4. Bend and break off along line 4; this removes the upper third of the outer pinky column. Now your cutters can reach the two middle tabs.
 5. Cut along the two lines marked 5; this removes the middle third of the outer pinky column.
+6. File or sand down any excess nubs along the new edge of the board.
+
+## Hillside 46
+
+![Hillside 46 cut lines](image/build/pinky_cuts/remove_46.png)
+ 
+For many of the cuts there is a hole mid way throught the cut so the cut can be done in two smaller pieces. If needed, you can make two cuts to the hole forming a V, and then cut from the hole to the slot.
+ 
+1. Cut along the two lines marked 1. The cut by the part of the board that will remain will be part of the final board edge, so you want it in line with the slot.
+2. Bend and break off along the -br- line that can now bend. This gives access to two of the three lines marked 2.
+3. Cut along the three lines marked 2, similar to how it was done for 1.
+4. Bend and break off along the -br- line that can now bend. This removes the lower third of the outer pinkie column. 
+5. Cut along the two lines marked A. Again, the cut by the column that will remain will be part of the final board outline.
+6. Bend and break off along the -br- line that can now bend. This removes the upper third of the outer pinkie column.
+7. Cut along the two lines marked Y and Z. This removes the middle third of the outer pinkie column.
 6. File or sand down any excess nubs along the new edge of the board.
  
 ## Hillside 48
