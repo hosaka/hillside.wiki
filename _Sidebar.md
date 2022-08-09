@@ -29,7 +29,7 @@
 - [Switches](Switches)
 - [Keycaps](Keycaps)
 - [Troubleshooting](Troubleshooting)
-- [Removing Outer Pinky Column](Removing%20Outer%20Pinky%20Column)
+- [Removing Outer Pinkie Column](Removing%20Outer%20Pinkie%20Column)
 
 ### Modifying
 - [Forking and Modifying](Forking%20and%20Modifying)
