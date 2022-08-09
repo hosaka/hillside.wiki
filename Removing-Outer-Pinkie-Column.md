@@ -23,7 +23,7 @@ Using a pair of flush cut pliers, and cutting near the joint of the pliers for l
 
 ![Hillside 46 cut lines](image/build/pinkie_cuts/remove_46.png)
  
-For many of the cuts there is a hole mid way throught the cut so the cut can be done in two smaller pieces. If needed, you can make two cuts to the hole forming a V, and then cut from the hole to the slot.
+For many of the cuts there is a hole mid way throught the cut so that the cut can be done in two smaller steps. If needed, you can also make two cuts to the hole forming a V and then cut from the hole to the slot.
  
 1. Cut along the two lines marked 1. The cut by the part of the board that will remain will be part of the final board edge, so you want it in line with the slot.
 2. Bend and break off along the -br- line that can now bend. This gives access to two of the three lines marked 2.
