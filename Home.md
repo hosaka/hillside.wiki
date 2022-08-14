@@ -99,4 +99,4 @@ You will be fine if you place all components on the top of the board. But they d
 - The reset, TRRS and battery switch make more sense on top for access and height, though electrically either side is fine.
 - The LEDs go on the top to create underglow. They'll work on the bottom, but will shine brightly in your eyes.
 
-(You *could* put the MCU on the bottom, just match the hole labels on bottom side then.)
+(You *could* put the MCU on the bottom. It is the same as thinking about putting the MCU on the top and the key switches on the bottom. Just match the hole labels on the bottom side then. This will generally mean the component rich side of the MCU faces the PCB.)
