@@ -89,11 +89,14 @@ The build guide images were created for the Hillside 48,
 The build links to the right will step you through
  constructing your board. 
 
-**All components go on the top side of the board.**
-(Well, you could put the diodes on the bottom instead,
-  but on the top they are protected and hidden by the switches.)
+### Component Placement
 
-**The MCUs go with the side with the components face down.**
-A sure way to check is to match up the pin labels on the MCU
- with the hole labels on the side of the board you are putting the MCU on,
- the current top side.
+You will be fine if you place all components on the top of the board. But they don't *all* need to be on the top. Specifically:
+
+- The side you type on is the top. The key switches go on the top.
+- The MCU goes on the top. In terms of the orientation of the MCU, look at the "Match with MCU labels" arrows on the *top* side of the PCB and match those holes to the pin labels on *your* MCU. This usually means the smooth, component free, side of the MCU will face up and the component filled side down. But check the pin labels on *your* MCU. You solder on the bottom, but do not match to the labels on the bottom side of the PCB.
+- The diodes, capacitors, resistors and ESD chip can go on the top or bottom.
+- The reset, TRRS and battery switch make more sense on top for access and height, though electrically either side is fine.
+- The LEDs go on the top to create underglow. They'll work on the bottom, but will shine brightly in your eyes.
+
+(You *could* put the MCU on the bottom, just match the hole labels on bottom side then.)
