@@ -97,6 +97,6 @@ You will be fine if you place all components on the top of the board. But they d
 - The MCU goes on the top. In terms of the orientation of the MCU, look at the "Match with MCU labels" arrows on the *top* side of the PCB and match those holes to the pin labels on *your* MCU. This usually means the smooth, component free, side of the MCU will face up and the component filled side down. But check the pin labels on *your* MCU. You solder on the bottom, but do not match to the labels on the bottom side of the PCB.
 - The diodes, capacitors, resistors and ESD chip can go on the top or bottom.
 - The reset, TRRS and battery switch make more sense on top for access and height, though electrically either side is fine.
-- The LEDs go on the top to create underglow. They'll work on the bottom, but will shine brightly in your eyes.
+- The LEDs go on the top facing *down*. To work electrically, they need to shine through the hole in the PCB and be oriented with the ground pin. You could put them on the bottom and shining up if you wanted.
 
 (You *could* put the MCU on the bottom. It is the same as thinking about putting the MCU on the top and the key switches on the bottom. Just match the hole labels on the bottom side then. This will generally mean the component rich side of the MCU faces the PCB.)
