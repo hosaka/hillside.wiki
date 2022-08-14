@@ -1,6 +1,11 @@
 Soldering the LEDs is a good first step as they are susceptible to heat damage.
 If you damage one, you may not want it attached to a PCB to which you've already attached several other components. If you decide to not install LEDs, you can add them later, but you will first need to desolder the nearby switches to have room to solder the LEDs.
 
+The LEDs go on top facing down.
+
+![LEDs on top facing down, lighing under the board](image/build/Leds_in_place.png "PCB")
+
+
 First ensure you have the proper tools.
 I found a normal solder tip more useful than a pointy SMT one.
 
@@ -12,9 +17,9 @@ You will be less prone to make mistakes if you tin the same pad for each footpri
 
 ![LED footprint with one pad tinned with solder](image/led_tinned.png "LED pad tinned")
 
-Grip LED with reverse tweezers, place it in the cutout with the notched leg aligned with the pad the triangle next to it. These are the ground leg and pad.
+Grip LED with reverse tweezers, place it in the cutout with the notched leg aligned with the pad with the triangle next to it. These are the ground leg and pad.
 
-With iron in one hand and the tweezers holding the LED in the other, remelt the solder on the pad. As the solder melts, gently push the LED down so the leg is flat on the board. Ideally, some solder will flow on top of the leg as you do this. If the LED is rotated sideways, adjust it with the tweezers so it is fairly square and all the legs and pads have room to be soldered. Perfectly aligned is not necessary though.
+With the iron in one hand and the tweezers holding the LED in the other, remelt the solder on the pad. As the solder melts, gently push the LED down so the leg is flat on the board. Ideally, some solder will flow on top of the leg as you do this. If the LED is rotated sideways, adjust it with the tweezers so it is fairly square and all the legs and pads have room to be soldered. Perfectly aligned is not necessary though.
 
 ![LED tacked down in place wit one leg partially soldered to board](image/led_one_leg_tacked.png "LED tacked")
 
