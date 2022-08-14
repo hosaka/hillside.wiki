@@ -3,7 +3,7 @@ If you damage one, you may not want it attached to a PCB to which you've already
 
 The LEDs go on top facing down.
 
-![LEDs on top facing down, lighing under the board](image/build/Leds_in_place.png "PCB")
+![LEDs on top facing down, lighting under the board](image/build/leds_in_place.png "PCB")
 
 
 First ensure you have the proper tools.
