@@ -1,7 +1,7 @@
 Soldering the LEDs is a good first step as they are susceptible to heat damage.
 If you damage one, you may not want it attached to a PCB to which you've already attached several other components. If you decide to not install LEDs, you can add them later, but you will first need to desolder the nearby switches to have room to solder the LEDs.
 
-The LEDs go on top facing down.
+The LEDs go on top, facing down, rotated to align with ground pin.
 
 ![LEDs on top facing down, lighting under the board](image/build/leds_in_place.png "PCB")
 
