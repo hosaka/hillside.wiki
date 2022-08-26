@@ -78,6 +78,7 @@ There are two main options:
 | Machine pin female sockets | 0.1" pitch, single row of 12 | 4 | [MKUltra](https://mkultra.click/mill-max-micro-controller-sockets-and-pins/) | $10 |
 | MCU pins | Mil-Max pin: 3320-0-00-15-00-00-03-0 | 48 | [MKUtra](https://mkultra.click/mill-max-micro-controller-sockets-and-pins/), [DigiKey](https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/3320-0-00-15-00-00-03-0/4147392), LittleKeyboards   |  $5 |
 
+There are also longer .5" pins P/N 3320-1-00-15-00-00-03-0. 
 The [nRFMicro wiki](https://github.com/joric/nrfmicro/wiki/Sockets) has more information on machine pin sockets.
 
 - If you will *never* use a nice!nano wireless MCU, the common choice is ultra low Mil-Max headers and brass pins. The 48 pins come loose and you need to push them into the sockets to align them in a row before soldering the pins to the MCU, but the MCU sits a few millimeters lower as a result.
