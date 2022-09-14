@@ -5,17 +5,35 @@ Some, such as JLCPCB, can also do PCB Assembly (PCBA), sourcing and soldering al
 
 There are three different options of how to order from JLCPCB. 
 The most finished option puts components on the top of both keyboard halves. 
-But it creates five keyboards, which might be more than you need.
+But it creates five keyboards, which may be more than you need.
 
-| | Order Option   | Cost | Keyboard Result Shipped |
+| | Order Option   | Cost | Shipped Result |
 | --- | ---     | ---  | --- |
 | A | Five PCBs with SMT components on the PCB top and five PCBs with SMT components on the PCB bottom.  | \$47 | Five keyboards. SMT components on the keyboard top. |
 | B | Five PCBs with SMT components on the PCB top.  |  \$24 | Two keyboards. SMT components on the top of the keyboard's left half and the bottom of the keyboards's right half. Plus a spare PCB with components on it. |
-| C | Five PCBs    | \$10 | Two and a half keyboards of PCBs. No components.|
+| C | Five Bare PCBs    | \$10 | Bare PCBs for two and a half keyboards. No components.|
 
 These costs exclude shipping, which might run \$23. (As of July 2022)
 
 Below is how to order in each of these ways.
+
+# How to Order Bare PCBs
+
+Do the "Fabricate Left Board PCB" and the two checkout parts of the "How to Order Five PCBA Keyboards" below, adding one item of five PCBs to the cart.
+
+Though I recommend ordering two PCBA keyboards. It sources many parts for you and saves much detailed solder work.
+
+
+# How to Order Two PCBA Keyboards
+
+Ordering two keyboards with PCBA is the same process as the "How to Order Five PCBA Keyboards" below.
+
+Except:
+
+- In Select/Confirm Parts, _deselect_ the reset switch, SW1. Otherwise it will be sticking down on the right half of your keyboard and, being taller than the other components, likely press against the desk surface. 
+- Only order the left board. The one with PCBA on top with the top\_boards.csv file.
+
+You will need to source the reset switch separately and hand solder it to the top of each keyboard side. It is an easy part to solder.
 
 
 # How to Order Five PCBA Keyboards
@@ -34,7 +52,7 @@ Get the Hillside 46 Gerber and PCBA zip from the
 Go to [JLCPCB's quote page](https://cart.jlcpcb.com/quote).
 
 
-## Configure Left Board PCB Fabrication
+## 1) Fabricate Left Board PCB
 
 Upload the Gerber zip. If their server is not busy, it will create pictures and populate the dimensions. If it is busy, such as on the weekend, it may never.
 
@@ -51,7 +69,7 @@ Set the options. The default options are surrounded by ():
 - (Flying Probe: fully, Castellated holes: no)
 - Remove order number: Specify. As it is on the PCB under the MCU.
 
-## Configure Left Board PCBA Components on Top
+## 2) PCBA Components on Top of Left Board 
 
 ### Set PCBA Options
 Toggle on PCBA at the bottom of the page and configure the PCBA options.
@@ -84,16 +102,16 @@ Using the files in the zip's PCBA folder:
 - The preview they show is often not very useful as it may have the parts far off the board. It is more a here are the parts and the board. The engineers will ensure the final placement, and you will confirm at DFM Analysis later.
 - Save to card
 
-## Configure Right Board Fabrication and PCBA
+## 3) Fabricate and PCBA of Right Board 
 
-Go back to the [JLCPCB's quote page](https://cart.jlcpcb.com/quote) and add the second item, repeating the above fabrication and PCBA steps. 
+Go back to the [JLCPCB's quote page](https://cart.jlcpcb.com/quote) and add the second item, repeating the above fabricate and PCBA steps. 
 
 **But this time**:
 
  - Select Assembly Side **bottom**
  - Upload the **bottom**\_boards.csv position file
  
-## Cart Check Out
+## 4) Cart Checkout
 
 Once both sides are in the cart, check that:
 
@@ -107,19 +125,19 @@ Once both sides are in the cart, check that:
 - Cost should run about \$47 before shipping.
 - Go to Secure Checkout
 
-## Secure Checkout
+## 5) Secure Checkout
 
 Confirm that the cost of the parts looks like both boards, not just one.
 Choose shipping and pay.
 
-## PCBA Confirm Process
+## 6) PCBA Confirm Process
 
 In a few hours, you will need to review the placement by the engineers.
 Clicking on the "Confirm Production" button takes you to a dialog to review and confirm. It does not immediately confirm.
 
 Their system may warn about the reset switch, SW1, that "More than one solder foot corresponds to the same pad." This is fine by design and not a concern. The Gerber Fab file notes that, but they may not see it.
 
-## PCBA Color Options
+# PCBA Color Options
 
 JLCPCB's Economic PCBA has limited finish and color combination options:
 
@@ -127,22 +145,3 @@ JLCPCB's Economic PCBA has limited finish and color combination options:
    - Lead-free: Black or Green
    - ENIG: Green
    - Or the expensive standard process at $25 setup per side.
-
-
-# How to Order Two PCBA Keyboards
-
-Ordering two keyboards with PCBA is the same general process as the "Order Five PCBA Keyboards".
-
-Except:
-
-- In Select/Confirm Parts, deselect the reset switch, SW1. Otherwise it will be sticking down on the right half of your keyboard and, being taller than the other components, likely press against the desk surface. 
-- Only order the left board. The one with PCBA on top with the top\_boards.csv file.
-
-You will need to source the reset switch separately and hand solder it to the top of each keyboard side. It is an easy part to solder.
-
-
-# How to Order Bare PCBs
-
-Do just the "Configure Left Board PCB Fabrication" part of the "Order Five PCBA Keyboards", adding one item of five PCBs to the cart.
-
-
