@@ -7,6 +7,7 @@ THIS LIST IS INCOMPLETE
 | Part  | Type  | Count | Shop  | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
 | MCU    | ProMicro | 2 |  [TENSTAR ROBOT](https://a.aliexpress.com/_mtAzrvk)   | $12 |
+| Reset| 5.2mm square tactile button | 2 | | $1 |
 | TRRS socket |KAN | 2 |  [Shop1668518 Store](https://aliexpress.com/item/1005001928651798.html)   | $1 |
 
 ## Switches, Keycaps and Cables

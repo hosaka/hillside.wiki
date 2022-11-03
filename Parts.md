@@ -9,7 +9,7 @@ In many cases just the footprint and specification matters, e.g. SOT-23 and BAV7
 I've listed the specification and footprint but also specific parts and sources that I used or that seem like good choices. 
 The sources are mostly focused on the USA, where I am.
 
-If you have the factory do PCBA on the Hillside 46, you do not need to separately order those SMT parts. Those should be the diodes, resistors, capacitors, ESD chip, and possibly the reset switch.
+On the Hillside 46, having the factory do PCBA saves sourcing many of these parts. This includes the SMT diodes, resistors, capacitors and ESD chip. Also optionally the reset and battery power switches.
 
 ## Board Hardware
 
@@ -19,7 +19,7 @@ At its core, the board needs MCUs, diodes, TRRS jacks and optionally reset switc
 | ---   | ----  | ----:   | --- | ---: |
 | MCU    | ProMicro, Elite-C, Nice!nano | 2 |  [Keebio](https://keeb.io/collections/diy-parts/products/elite-c-low-profile-version-usb-c-pro-micro-replacement-atmega32u4), [MKUltra](https://mkultra.click/elite-c-v4/), [LittleKeyboards](https://www.littlekeyboards.com/collections/mcus/products/elite-c-v3)   | $36  |
 | Diodes |  BAV70 SOT-23 | 24, 28 or 30  | [Digi-Key](https://www.digikey.com/en/products/detail/panjit-international-inc/BAV70-AU-R1-000A1/14660844), [Mouser](https://www.mouser.com/ProductDetail/Toshiba/BAV70LM?qs=BZBei1rCqCActe0RKyHdcw%3D%3D), [LCSC](https://lcsc.com/product-detail/Switching-Diode_Jiangsu-Changjing-Electronics-Technology-Co-Ltd-BAV70_C68978.html) | $5 |
-| TRRS Jack | MJ-4PP-9 or PJ-320A | 2 | [MKUltra](https://mkultra.click/pj-320a-3-5mm-trrs-jack/), [Keebio](https://keeb.io/products/trrs-jack-3-5mm), [Amazon](https://www.amazon.com/uxcell-Connector-Female-Socket-PJ-320A/dp/B07KY8NMD5) | $1 |
+| TRRS Jack | MJ-4PP-9 or PJ-320A | 2 | [MKUltra](https://mkultra.click/pj-320a-3-5mm-trrs-jack/), [Keebio](https://keeb.io/products/trrs-jack-3-5mm), [Amazon](https://www.amazon.com/uxcell-Connector-Female-Socket-PJ-320A/dp/B07KY8NMD5), [LCSC](https://lcsc.com/product-detail/Audio-Connectors_XKB-Connectivity-PJ-320A_C2884926.html) | $1 |
 | Reset Switch  | 5.2 x 5.2 mm | 2 | Alps SKQG at [Mouser](https://www.mouser.com/ProductDetail/Alps-Alpine/SKQGAFE010?qs=N5Jky1br14NfR%252BVUVAoP9A%3D%3D), COMAX at [Digi-Key](https://www.digikey.com/en/products/detail/apem-inc/MJTP1117/1795496), [SparkFun](https://www.sparkfun.com/products/8720), [LCSC](https://lcsc.com/product-detail/Tactile-Switches_ALPSALPINE-SKQGAFE010_C202424.html) | $1 |
 
 Either the Alps SKQG or a COMAX work as the reset switch.
@@ -98,8 +98,8 @@ You'll need switches, keycaps, a USB cable to your computer, and a common TRS ca
 | ---   | ----  | ----:   | --- | ---: |
 | Switches | Choc v1 | 48, 52 or 56 |  [MKUltra](https://mkultra.click/choc-switches), [LittleKeyBoards](https://www.littlekeyboards.com/collections/keyboard-switches), [MechanicalKeyboards](https://mechanicalkeyboards.com/shop/index.php?l=product_detail&p=6340), [SplitKB](https://splitkb.com/collections/switches-and-keycaps/products/kailh-low-profile-choc-switches)  | $33 |
 | Keycaps | Choc v1 | 48, 52 or 56 |  MBK: <br>-MKUltra ([black/white](https://mkultra.click/mbk-choc-keycaps), [dyed colors](https://mkultra.click/mbk-colors/), [factory colors](https://mkultra.click/mbk-factory-colors/)) <br> -LittleKeyboards([black/white big kit](https://www.littlekeyboards.com/collections/new-products/products/mbk-choc-low-profile-keycaps), Legend, Glow) <br> -SplitKB ([colors](https://splitkb.com/collections/switches-and-keycaps/products/coloured-blank-mbk-choc-low-profile-keycaps)) <br> MoErgo POM: [SplitKB](https://splitkb.com/collections/switches-and-keycaps/products/moergo-mcc-profile-1u-keycap), [MKUltra](https://mkultra.click/moergo-mcc-pom-1u-keycap/) <br>Artisan: [Asymplex](https://www.asymplex.xyz/category/choc)    | $19 |
-| TRS or TRRS cable | 3.5mm  | 1 | [TripLite](https://www.tripplite.com/3.5mm-mini-stereo-audio-cable-for-microphones-speakers-headphones-male-1-ft~P312001) (angled or straight plastic, one foot), Keebio(straight brass, metal sleeved, three foot), ZapCables(custom, metal jack), Mouser [SparkFun](https://www.sparkfun.com/products/14163) (plastic 90, one foot)| $7 |
-| USB-C cable |    | 1 | Your choice, but the [Boardsource](https://boardsource.xyz/store/5f2ef9f22bf5e8714a60f62f) silicon one is very flexible.  |  $12 |   
+| TRS or TRRS cable | 3.5mm  | 1 | [TripLite](https://www.tripplite.com/3.5mm-mini-stereo-audio-cable-for-microphones-speakers-headphones-male-1-ft~P312001) 1' angled or straight plastic <br>[Keebio](https://keeb.io/collections/diy-parts/products/trrs-cable?variant=8139444519018) 1' and 3', angled or straight<br>Mouser [SparkFun](https://www.sparkfun.com/products/14163) 1' angled <br>[Hosa CMM-100.8RR](https://www.adorama.com/hocmm1008rr.html) 8" angled <br>[Teenage Engineering](https://www.chicagomusicexchange.com/products/teenage-engineering-po-multi-colored-sync-cable-kit-1072792) 6" straight <br>[Cable Mart](https://www.mycablemart.com/store/cart.php?m=product_detail&p=5768) 6" angled <br> Search: short 3.5mm TRS cable| $7 |
+| USB-C cable |    | 1 | [Boardsource](https://boardsource.xyz/store/5f2ef9f22bf5e8714a60f62f) 3' USB-A to C, very flexible silicon <br>[Keebio](https://keeb.io/collections/diy-parts/products/usb-c-to-usb-c-cable)  3' and 1' USB-C to C<br>[Tripp Lite U420-001-RA](https://www.digikey.com/en/products/detail/tripp-lite/U420-001-RA/15298679) 1' angle to straight USB-C to C <br>[Adafruit](https://www.adafruit.com/product/4432) 90 degree angle adaptor USB-C to C|  $12 |   
 
 - You do *not* need a super high speed USB-C cable,
   there is not much traffic from a keyboard to the computer.
@@ -112,9 +112,9 @@ Separating all the pads and pins on the board bottom from anything conductive yo
 
 | Part  | Type  | Count | US Shops | Cost  |
 | ---   | ----  | ----:   | --- | ---: |
-| Silicon Feet | 2mm such as 3M SJ5302   | about 16 | Amazon | $8 |
+| Silicon Feet | 2mm such as 3M SJ5302   | about 16 to 30 | Amazon | \$8 |
 
-More bump-on options: [Hexagons 3.2 or 1.6mm](https://www.mouser.com/ProductDetail/3M-Electronic-Specialty/SJ-5201-LT.BROWN?qs=fltJrqpyVmUyyECodR4FZw%3D%3D)
+More bump-on options: [Hexagons 3.2 or 1.6mm](https://www.mouser.com/ProductDetail/3M-Electronic-Specialty/SJ-5201-LT.BROWN?qs=fltJrqpyVmUyyECodR4FZw%3D%3D), [Dragon Grips .5mm](https://dragon-grips.com/collections/multi-use-grips)
 
 # Optional
 
