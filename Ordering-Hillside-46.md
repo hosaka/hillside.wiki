@@ -1,4 +1,4 @@
-You can order the Hillside 46 PCBs from many factories.
+You can order the Hillside 52 or 46 PCBs from many factories.
 Some, such as JLCPCB, can also do PCB Assembly (PCBA), sourcing and soldering all the SMT components for you, 
  saving much detailed hand soldering work.
 
@@ -19,14 +19,14 @@ Below is how to order in each of these ways.
 
 # How to Order Bare PCBs
 
-Do the "Fabricate Left Board PCB" and the two checkout parts of the "How to Order Five PCBA Keyboards" below, adding one item of five PCBs to the cart.
+Do the "Fabricate Left Board PCB" and the two checkout parts of the below "How to Order Five PCBA Keyboards", adding one item of five PCBs to the cart.
 
 Though I recommend ordering two PCBA keyboards. It sources many parts for you and saves much detailed solder work.
 
 
 # How to Order Two PCBA Keyboards
 
-Ordering two keyboards with PCBA is the same process as the "How to Order Five PCBA Keyboards" below.
+Ordering two keyboards with PCBA is the same process as the below "How to Order Five PCBA Keyboards".
 
 Except:
 
@@ -46,7 +46,7 @@ You need to configure two items into the JLCPCB shopping cart, each with two par
 The first involves the Gerber zip and the PCBA folder BoM and the top\_boards file.
 The second involves the same Gerber and BoM files but the bottom\_boards file.
 
-Get the Hillside 46 Gerber and PCBA zip from the
+Get the Gerber and PCBA zip from the
  Hillside [releases](https://github.com/mmccoyd/hillside/releases) page.
 
 Go to [JLCPCB's quote page](https://cart.jlcpcb.com/quote).
@@ -99,7 +99,7 @@ Using the files in the zip's PCBA folder:
 
 ### Save to Cart
 
-- The preview they show is often not very useful as it may have the parts far off the board. It is more a here are the parts and the board. The engineers will ensure the final placement, and you will confirm at DFM Analysis later.
+- The preview should show components placed and rotated over spots on the board that look meant for them, in terms of silkscreen lines around them and traces leading to them. The engineers will ensure the final placement, and you will confirm at DFM Analysis later.
 - Save to card
 
 ## 3) Fabricate and PCBA of Right Board 
@@ -132,7 +132,7 @@ Choose shipping and pay.
 
 ## 6) PCBA Confirm Process
 
-In a few hours, you will need to review the placement by the engineers.
+In a few hours, you will need to review the DFM analysis placement by the engineers.
 Clicking on the "Confirm Production" button takes you to a dialog to review and confirm. It does not immediately confirm.
 
 Their system may warn about the reset switch, SW1, that "More than one solder foot corresponds to the same pad." This is fine by design and not a concern. The Gerber Fab file notes that, but they may not see it.

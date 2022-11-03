@@ -9,7 +9,7 @@ In many cases just the footprint and specification matters, e.g. SOT-23 and BAV7
 I've listed the specification and footprint but also specific parts and sources that I used or that seem like good choices. 
 The sources are mostly focused on the USA, where I am.
 
-On the Hillside 46, having the factory do PCBA saves sourcing many of these parts. This includes the SMT diodes, resistors, capacitors and ESD chip. Also optionally the reset and battery power switches.
+On the Hillside 52 or 46, having the factory do PCBA saves sourcing many of these parts. This includes the SMT diodes, resistors, capacitors and ESD chip. Also optionally the reset on both and the battery power switches on the 52.
 
 ## Board Hardware
 
