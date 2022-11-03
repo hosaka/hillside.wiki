@@ -34,7 +34,7 @@ If you would like to make changes to the boards,
 
 ### Ordering the Hillside 52 or 46
 
-See [Ordering Hillside 52 or 46](./Ordering%20Hillside%2046).
+See [Ordering Hillside 52 or 46](./Ordering%20Hillside%2052%20or%2046).
  
 ### Ordering the others
 

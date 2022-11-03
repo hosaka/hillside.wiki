@@ -1,7 +1,7 @@
 ### [Home](Home)
 
 ### Ordering
-- [Ordering Hillside 46](Ordering%20Hillside%2046)
+- [Ordering Hillside 52 or 46](Ordering%20Hillside%2052%20or%2046)
 
 ### Keymap
 - [Hillside 52 Keymap](Hillside%2052%20Keymap)
