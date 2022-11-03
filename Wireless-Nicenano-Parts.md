@@ -15,3 +15,12 @@ You do not _need_ the power switch and decoupling capacitor if you want to solde
 - The battery leads are soldered to the board, so it does not need a connector.
 - The power switch is double pole double throw as the double pole mount is sturdier; this model is also symmetric, which is important for a reversible board. The listed switch is side activated, there is a JS Series top activated one with an identical footprint that would work fine as well (part JS202011CQN).
 - The capacitors mitigate power surge when turning on the battery. They are already present on the nice!nano MCU, so are not needed with that wireless MCU. They only need to handle 4.2v, but a bit more capable is rarely bad.
+
+
+## Hillside 46/40
+
+A wider footprint gives more options for the power switch, which the factory can also install as part of the PCBA.
+
+| Company | Model | LCSC # | Cost | 
+| ---     | ---   | ---    | ---  | 
+Korean Hroparts Elec | K3-2235D-F1  | C189615  |.17 @ 2+ |
