@@ -141,7 +141,9 @@ Their system may warn about the reset switch, SW1, that "More than one solder fo
 
 JLCPCB's Economic PCBA has limited finish and color combination options:
 
-   - Leaded: Any except purple or yellow. Black or Green allows doing PCBA on two or five PCBs of a five PCB run. Presumably as they are more common.
+   - Leaded: Any except purple or yellow. 
    - Lead-free: Black or Green
    - ENIG: Green
    - Or the expensive standard process at $25 setup per side.
+
+With leaded black or green you can do PCBA on two or five PCBs of a five PCB fabrication run. If you have absolutely *no one* to give, pawn off, or sell any extras to, this saves a few componenents and a some cost. But if you might sell or pawn off the extras, that is likely easier with PCBA'd keyboards than bare PCBs. For the option of components on both tops, doing PCBA on two gives you two PCBA'd keyboards and three keyboards worth of bare PCBs. For the option of components on the left top and right bottom, this gives you one PCBA'd keyboard and three bare PCBs. 
