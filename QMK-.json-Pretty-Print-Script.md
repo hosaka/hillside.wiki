@@ -1,7 +1,7 @@
 
 The [QMK configurator](https://config.qmk.fm/#/handwired/hillside/52/LAYOUT) is an easy way to edit the keymap.json. 
 But if you also want to hand edit the keymap.json,
-  you may want to reformat it from the configurator's default 
+  you may want to reformat it away from the configurator's default 
   output of one key per line.
 
 This site's [json2hill.py](./script/json2hill.py) script

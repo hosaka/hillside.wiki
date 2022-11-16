@@ -43,6 +43,10 @@ ROW_SIZES = {
            (38, 7), # bottom alpha
            (46, 4), # thumb arch
            ],
+    "48": [(24, 6), # top and middle alpha
+           (38, 7), # bottom alpha
+           (48, 5), # thumb arch
+           ],
     "52": [(24, 6), # top and middle alpha
            (38, 7), # bottom alpha  (redundant given the same sized next row)
            (52, 7), # bottom row and thumb arch combined
