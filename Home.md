@@ -11,59 +11,31 @@ Hillside is provided as KiCad files, zips of the files for ordering the PCB,
   build documentation, and QMK and ZMK firmware files.
 
 Building a Hillside involves some soldering skills and tools, having the PCBs created, ordering parts, and assembly. 
-For the Hillside 52 and 46, the factory can solder the SMT parts.
+For the Hillside 52 and 46, the factory can supply and solder the SMT parts.
 
 ## Soldering Skills and Tools
 
 You need decent small electronics soldering skills and a _temperature controlled_ iron.
 The through-hole parts are easy with good soldering technique.
 The SMT parts require a more careful touch but are the larger and easier SMT sizes.
-See [Soldering Skills and Tools](./Soldering%20Skills%20and%20Tools) for some useful guides and videos.
+See [Skills and Tools](./Skills%20and%20Tools) for some useful guides and videos.
 A bad solder job will increase your frustration and likely require debugging.
 A good clean solder job is likely to lead to a trouble-free assembly.
 
 ## PCB Manufacturing
 
-The PCB gerber and drill files to send to a PCB manufacturer are
+To order PCBs directly, use the gerber and drill files
   under [releases](https://github.com/mmccoyd/hillside/releases) 
-  and in the commits history.
+  (or in the commits history).
+See the detail pages for more specifics:
+
+- [Hillside 52 or 46](./Ordering%20Hillside%2052%20or%2046) including PCBA parts options.
+- [Hillside 48 or 56](./Ordering%20Hillside%2048%20or%2056)
+
+Prebuilt options are also described in the repo [readme](https://github.com/mmccoyd/hillside).
 If you would like to make changes to the boards, 
-  the KiCad files are in the specific board directories
-  [here](https://github.com/mmccoyd/hillside/).
-
-
-### Ordering the Hillside 52 or 46
-
-See [Ordering Hillside 52 or 46](./Ordering%20Hillside%2052%20or%2046).
- 
-### Ordering the others
-
-Upload to a [PCB manufacturer](https://pcbshopper.com/)
-  the [latest release](https://github.com/mmccoyd/hillside/releases)
-   of that board's gerber files.
-I have used both [JLCPCB](https://jlcpcb.com)
- and [AllPCB](https://allpcb.com) 
- with settings of: 10mil trace, 0.4mm min drill hole/via size, 2 layers,
- 1.6mm board, 1oz copper. See the board details for the PCB size.
-
-One thing that the fab might ask about is within the encoder footprint 
-  along the bottom of the board.
-That footprint handles either a choc switch or an encoder.
-Yet the choc switch's right stabilizer hole 
-   is *right* next to the ground pin hole for the encoder.
-If the stabilizer hole was the normal non-plated through-hole, 
-  they likely would complain that the two were too close.
-So the stabilizer hole is described as a plated though-hole 
-  and there is a note in the readme
-  within the gerber folder describing 
-  that it is fine if it joins with the adjacent 
-  plated through-hole ground pin for the encoder.
-But they may not read that note and may ask about it.
-
-The fabrication cost is around $11 plus $13 to $27 shipping
- (for five PCBs or two and a half keyboards)
- for a board with a simple solder mask and finish.
-
+  the KiCad files are in the specific 
+  [board directories](https://github.com/mmccoyd/hillside/).
 
 ## Parts
 

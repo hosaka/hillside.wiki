@@ -2,6 +2,8 @@ Now that the board works, we can add switches.
 
 The switches fit snuggly so soldering is easy. You can put all the switches for one half into place. Be mindful that the metal legs go into the holes as you insert them. Sometimes legs come a little bent to the side; straighten them as needed before inserting.
 
+If you are adding a rotary encoder, you need to trim off one of the wide suport legs as there was not space for holes for both of support legs.
+
 ![Board with most switches inserted](image/switches.png "Switches in left side of board")
 
 Once seated from the front, check that the switches are all the way in.

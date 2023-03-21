@@ -1,6 +1,6 @@
 You can order the Hillside 52 or 46 PCBs from many factories.
-Some, such as JLCPCB, can also do PCB Assembly (PCBA), sourcing and soldering all the SMT components for you, 
- saving much detailed hand soldering work.
+Some, such as JLCPCB, can also do PCB Assembly (PCBA). PCBA means the factory will source and solder all the PCBAed components for you, 
+ saving you much part sourcing and detailed hand soldering work.
 
 
 There are three different options of how to order from JLCPCB. 

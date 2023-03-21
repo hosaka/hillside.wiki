@@ -1,7 +1,8 @@
 ### [Home](Home)
 
 ### Ordering
-- [Ordering Hillside 52 or 46](Ordering%20Hillside%2052%20or%2046)
+- [Hillside 52 or 46](Ordering%20Hillside%2052%20or%2046)
+- [Hillside 48 or 56](Ordering%20Hillside%2048%20or%2056)
 
 ### Keymap
 - [Hillside 52 Keymap](Hillside%2052%20Keymap)
@@ -9,7 +10,7 @@
 - [QMK .json Pretty-Print Script](QMK%20.json%20Pretty-Print%20Script)
 
 ### Preparation
-- [Soldering Skills and Tools](Soldering%20Skills%20and%20Tools)
+- [Skills and Tools](Skills%20and%20Tools)
 - [Parts](Parts)
 - [Tenting, Case and Optional Parts](Tenting,%20Case%20and%20Optional%20Parts)
 - [Wireless Nice!nano Parts](Wireless%20Nicenano%20Parts)
