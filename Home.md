@@ -18,6 +18,7 @@ For the Hillside 52 and 46, the factory can supply and solder the SMT parts.
 You need decent small electronics soldering skills and a _temperature controlled_ iron.
 The through-hole parts are easy with good soldering technique.
 The SMT parts require a more careful touch but are the larger and easier SMT sizes.
+(Though for the 52 and 46, the factory can do the SMT soldering for you.)
 See [Skills and Tools](./Skills%20and%20Tools) for some useful guides and videos.
 A bad solder job will increase your frustration and likely require debugging.
 A good clean solder job is likely to lead to a trouble-free assembly.

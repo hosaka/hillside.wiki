@@ -1,3 +1,7 @@
+| |  |
+|:-----------|:----------------|
+|  ![Hillside 48](https://github.com/mmccoyd/hillside/wiki/image/48/hill48_600.png) | ![Hillside 56](https://github.com/mmccoyd/hillside/wiki/image/family/hill56_600.png) |
+
 You can order the Hillside 48 or 56 PCBs from many factories. Common choices for small orders are JLCPCB, AllPCB and PCBWay. These and other options can be found at [PCBShopper](https://pcbshopper.com/).
 
 Below are details for JLCPCB.

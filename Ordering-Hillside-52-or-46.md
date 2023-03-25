@@ -1,3 +1,7 @@
+| |  |
+|:-----------|:----------------|
+| ![Hillside 52](https://github.com/mmccoyd/hillside/wiki/image/52/hill52_photo_600.png) | ![Hillside 46](https://github.com/mmccoyd/hillside/wiki/image/46/hill46_photo_600.png) | 
+
 You can order the Hillside 52 or 46 PCBs from many factories.
 Some, such as JLCPCB, can also do PCB Assembly (PCBA). PCBA means the factory will source and solder all the PCBAed components for you, 
  saving you much part sourcing and detailed hand soldering work.
